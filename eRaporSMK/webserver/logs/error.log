@@ -1,0 +1,1062 @@
+[Mon May 29 08:09:14.057111 2023] [mpm_winnt:notice] [pid 23028:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s configured -- resuming normal operations
+[Mon May 29 08:09:14.058109 2023] [mpm_winnt:notice] [pid 23028:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon May 29 08:09:14.058109 2023] [core:notice] [pid 23028:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon May 29 08:09:14.061101 2023] [mpm_winnt:notice] [pid 23028:tid 380] AH00418: Parent: Created child process 25984
+[Mon May 29 08:09:14.309062 2023] [mpm_winnt:notice] [pid 25984:tid 396] AH00354: Child: Starting 64 worker threads.
+[Mon May 29 08:16:05.605453 2023] [mpm_winnt:notice] [pid 23028:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon May 29 08:16:07.619391 2023] [mpm_winnt:notice] [pid 25984:tid 396] AH00364: Child: All worker threads have exited.
+[Mon May 29 08:16:07.645345 2023] [mpm_winnt:notice] [pid 23028:tid 380] AH00430: Parent: Child process 25984 exited successfully.
+[Mon May 29 08:33:01.731402 2023] [mpm_winnt:notice] [pid 14060:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Mon May 29 08:33:01.732377 2023] [mpm_winnt:notice] [pid 14060:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon May 29 08:33:01.732377 2023] [core:notice] [pid 14060:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon May 29 08:33:01.736249 2023] [mpm_winnt:notice] [pid 14060:tid 380] AH00418: Parent: Created child process 11960
+[Mon May 29 08:33:02.011514 2023] [mpm_winnt:notice] [pid 11960:tid 396] AH00354: Child: Starting 64 worker threads.
+[Mon May 29 08:34:10.579204 2023] [mpm_winnt:notice] [pid 14060:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon May 29 08:34:12.580820 2023] [mpm_winnt:notice] [pid 11960:tid 396] AH00364: Child: All worker threads have exited.
+[Mon May 29 08:34:12.608491 2023] [mpm_winnt:notice] [pid 14060:tid 380] AH00430: Parent: Child process 11960 exited successfully.
+[Mon May 29 08:34:13.402291 2023] [mpm_winnt:notice] [pid 15508:tid 392] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Mon May 29 08:34:13.402291 2023] [mpm_winnt:notice] [pid 15508:tid 392] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon May 29 08:34:13.402291 2023] [core:notice] [pid 15508:tid 392] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon May 29 08:34:13.408149 2023] [mpm_winnt:notice] [pid 15508:tid 392] AH00418: Parent: Created child process 1804
+[Mon May 29 08:34:13.671666 2023] [mpm_winnt:notice] [pid 1804:tid 396] AH00354: Child: Starting 64 worker threads.
+[Mon May 29 08:41:40.047265 2023] [mpm_winnt:notice] [pid 15508:tid 392] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon May 29 08:41:42.049038 2023] [mpm_winnt:notice] [pid 1804:tid 396] AH00364: Child: All worker threads have exited.
+[Mon May 29 08:41:42.079294 2023] [mpm_winnt:notice] [pid 15508:tid 392] AH00430: Parent: Child process 1804 exited successfully.
+PHP Warning:  PHP Startup: Unable to load dynamic library 'bz2' (tried: C:\\php\\ext\\bz2 (The specified module could not be found), C:\\php\\ext\\php_bz2.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'curl' (tried: C:\\php\\ext\\curl (The specified module could not be found), C:\\php\\ext\\php_curl.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'fileinfo' (tried: C:\\php\\ext\\fileinfo (The specified module could not be found), C:\\php\\ext\\php_fileinfo.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'gd' (tried: C:\\php\\ext\\gd (The specified module could not be found), C:\\php\\ext\\php_gd.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'zip' (tried: C:\\php\\ext\\zip (The specified module could not be found), C:\\php\\ext\\php_zip.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'intl' (tried: C:\\php\\ext\\intl (The specified module could not be found), C:\\php\\ext\\php_intl.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'imap' (tried: C:\\php\\ext\\imap (The specified module could not be found), C:\\php\\ext\\php_imap.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'mbstring' (tried: C:\\php\\ext\\mbstring (The specified module could not be found), C:\\php\\ext\\php_mbstring.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'exif' (tried: C:\\php\\ext\\exif (The specified module could not be found), C:\\php\\ext\\php_exif.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'openssl' (tried: C:\\php\\ext\\openssl (The specified module could not be found), C:\\php\\ext\\php_openssl.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'pdo_pgsql' (tried: C:\\php\\ext\\pdo_pgsql (The specified module could not be found), C:\\php\\ext\\php_pdo_pgsql.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'pgsql' (tried: C:\\php\\ext\\pgsql (The specified module could not be found), C:\\php\\ext\\php_pgsql.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'soap' (tried: C:\\php\\ext\\soap (The specified module could not be found), C:\\php\\ext\\php_soap.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'sockets' (tried: C:\\php\\ext\\sockets (The specified module could not be found), C:\\php\\ext\\php_sockets.dll (The specified module could not be found)) in Unknown on line 0
+[Mon May 29 08:41:42.903064 2023] [mpm_winnt:notice] [pid 15012:tid 396] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Mon May 29 08:41:42.903064 2023] [mpm_winnt:notice] [pid 15012:tid 396] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon May 29 08:41:42.903064 2023] [core:notice] [pid 15012:tid 396] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon May 29 08:41:42.906968 2023] [mpm_winnt:notice] [pid 15012:tid 396] AH00418: Parent: Created child process 21044
+PHP Warning:  PHP Startup: Unable to load dynamic library 'bz2' (tried: C:\\php\\ext\\bz2 (The specified module could not be found), C:\\php\\ext\\php_bz2.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'curl' (tried: C:\\php\\ext\\curl (The specified module could not be found), C:\\php\\ext\\php_curl.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'fileinfo' (tried: C:\\php\\ext\\fileinfo (The specified module could not be found), C:\\php\\ext\\php_fileinfo.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'gd' (tried: C:\\php\\ext\\gd (The specified module could not be found), C:\\php\\ext\\php_gd.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'zip' (tried: C:\\php\\ext\\zip (The specified module could not be found), C:\\php\\ext\\php_zip.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'intl' (tried: C:\\php\\ext\\intl (The specified module could not be found), C:\\php\\ext\\php_intl.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'imap' (tried: C:\\php\\ext\\imap (The specified module could not be found), C:\\php\\ext\\php_imap.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'mbstring' (tried: C:\\php\\ext\\mbstring (The specified module could not be found), C:\\php\\ext\\php_mbstring.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'exif' (tried: C:\\php\\ext\\exif (The specified module could not be found), C:\\php\\ext\\php_exif.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'openssl' (tried: C:\\php\\ext\\openssl (The specified module could not be found), C:\\php\\ext\\php_openssl.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'pdo_pgsql' (tried: C:\\php\\ext\\pdo_pgsql (The specified module could not be found), C:\\php\\ext\\php_pdo_pgsql.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'pgsql' (tried: C:\\php\\ext\\pgsql (The specified module could not be found), C:\\php\\ext\\php_pgsql.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'soap' (tried: C:\\php\\ext\\soap (The specified module could not be found), C:\\php\\ext\\php_soap.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'sockets' (tried: C:\\php\\ext\\sockets (The specified module could not be found), C:\\php\\ext\\php_sockets.dll (The specified module could not be found)) in Unknown on line 0
+[Mon May 29 08:41:43.239788 2023] [mpm_winnt:notice] [pid 21044:tid 396] AH00354: Child: Starting 64 worker threads.
+[Mon May 29 08:42:59.790163 2023] [mpm_winnt:notice] [pid 15012:tid 396] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon May 29 08:43:01.792242 2023] [mpm_winnt:notice] [pid 21044:tid 396] AH00364: Child: All worker threads have exited.
+[Mon May 29 08:43:01.817617 2023] [mpm_winnt:notice] [pid 15012:tid 396] AH00430: Parent: Child process 21044 exited successfully.
+[Mon May 29 08:43:02.643941 2023] [mpm_winnt:notice] [pid 27980:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Mon May 29 08:43:02.643941 2023] [mpm_winnt:notice] [pid 27980:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon May 29 08:43:02.643941 2023] [core:notice] [pid 27980:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon May 29 08:43:02.647845 2023] [mpm_winnt:notice] [pid 27980:tid 380] AH00418: Parent: Created child process 27284
+[Mon May 29 08:43:02.971853 2023] [mpm_winnt:notice] [pid 27284:tid 396] AH00354: Child: Starting 64 worker threads.
+[Mon May 29 09:20:08.489844 2023] [mpm_winnt:notice] [pid 27980:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon May 29 09:20:10.510196 2023] [mpm_winnt:notice] [pid 27284:tid 396] AH00364: Child: All worker threads have exited.
+[Mon May 29 09:20:10.556173 2023] [mpm_winnt:notice] [pid 27980:tid 380] AH00430: Parent: Child process 27284 exited successfully.
+[Mon May 29 09:20:11.352999 2023] [mpm_winnt:notice] [pid 23020:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Mon May 29 09:20:11.352999 2023] [mpm_winnt:notice] [pid 23020:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon May 29 09:20:11.352999 2023] [core:notice] [pid 23020:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon May 29 09:20:11.355968 2023] [mpm_winnt:notice] [pid 23020:tid 380] AH00418: Parent: Created child process 27868
+[Mon May 29 09:20:11.640158 2023] [mpm_winnt:notice] [pid 27868:tid 396] AH00354: Child: Starting 64 worker threads.
+[Mon May 29 09:20:40.122316 2023] [mpm_winnt:notice] [pid 23020:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon May 29 09:20:42.140563 2023] [mpm_winnt:notice] [pid 27868:tid 396] AH00364: Child: All worker threads have exited.
+[Mon May 29 09:20:42.183032 2023] [mpm_winnt:notice] [pid 23020:tid 380] AH00430: Parent: Child process 27868 exited successfully.
+[Mon May 29 09:20:42.959009 2023] [mpm_winnt:notice] [pid 24912:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Mon May 29 09:20:42.960006 2023] [mpm_winnt:notice] [pid 24912:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon May 29 09:20:42.960006 2023] [core:notice] [pid 24912:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon May 29 09:20:42.962668 2023] [mpm_winnt:notice] [pid 24912:tid 380] AH00418: Parent: Created child process 27440
+[Mon May 29 09:20:43.241269 2023] [mpm_winnt:notice] [pid 27440:tid 396] AH00354: Child: Starting 64 worker threads.
+[Mon May 29 09:23:26.921121 2023] [mpm_winnt:notice] [pid 24912:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon May 29 09:23:28.945565 2023] [mpm_winnt:notice] [pid 27440:tid 396] AH00364: Child: All worker threads have exited.
+[Mon May 29 09:23:28.986505 2023] [mpm_winnt:notice] [pid 24912:tid 380] AH00430: Parent: Child process 27440 exited successfully.
+[Mon May 29 09:23:29.758404 2023] [mpm_winnt:notice] [pid 9464:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Mon May 29 09:23:29.758404 2023] [mpm_winnt:notice] [pid 9464:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon May 29 09:23:29.758404 2023] [core:notice] [pid 9464:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon May 29 09:23:29.761362 2023] [mpm_winnt:notice] [pid 9464:tid 380] AH00418: Parent: Created child process 22040
+[Mon May 29 09:23:30.077828 2023] [mpm_winnt:notice] [pid 22040:tid 396] AH00354: Child: Starting 64 worker threads.
+[Mon May 29 09:24:29.024699 2023] [mpm_winnt:notice] [pid 9464:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon May 29 09:24:32.110275 2023] [mpm_winnt:notice] [pid 22040:tid 396] AH00364: Child: All worker threads have exited.
+[Mon May 29 09:24:32.137055 2023] [mpm_winnt:notice] [pid 9464:tid 380] AH00430: Parent: Child process 22040 exited successfully.
+[Sat Jun 03 11:41:56.322071 2023] [mpm_winnt:notice] [pid 4964:tid 400] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Sat Jun 03 11:41:56.322118 2023] [mpm_winnt:notice] [pid 4964:tid 400] AH00456: Server built: Jan 15 2023 10:24:46
+[Sat Jun 03 11:41:56.322118 2023] [core:notice] [pid 4964:tid 400] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Sat Jun 03 11:41:56.324496 2023] [mpm_winnt:notice] [pid 4964:tid 400] AH00418: Parent: Created child process 8548
+[Sat Jun 03 11:41:57.154861 2023] [mpm_winnt:notice] [pid 8548:tid 444] AH00354: Child: Starting 64 worker threads.
+[Sat Jun 03 11:42:06.046645 2023] [mpm_winnt:notice] [pid 4964:tid 400] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sat Jun 03 11:42:08.079096 2023] [mpm_winnt:notice] [pid 8548:tid 444] AH00364: Child: All worker threads have exited.
+[Sat Jun 03 11:42:08.104497 2023] [mpm_winnt:notice] [pid 4964:tid 400] AH00430: Parent: Child process 8548 exited successfully.
+[Sat Jun 03 15:23:37.455979 2023] [mpm_winnt:notice] [pid 5724:tid 384] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Sat Jun 03 15:23:37.455979 2023] [mpm_winnt:notice] [pid 5724:tid 384] AH00456: Server built: Jan 15 2023 10:24:46
+[Sat Jun 03 15:23:37.456974 2023] [core:notice] [pid 5724:tid 384] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Sat Jun 03 15:23:37.459250 2023] [mpm_winnt:notice] [pid 5724:tid 384] AH00418: Parent: Created child process 8368
+[Sat Jun 03 15:23:38.961415 2023] [mpm_winnt:notice] [pid 8368:tid 396] AH00354: Child: Starting 64 worker threads.
+[Sun Jun 04 07:33:06.512349 2023] [mpm_winnt:notice] [pid 5724:tid 384] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun Jun 04 07:33:08.563754 2023] [mpm_winnt:notice] [pid 8368:tid 396] AH00364: Child: All worker threads have exited.
+[Sun Jun 04 07:33:08.594986 2023] [mpm_winnt:notice] [pid 5724:tid 384] AH00430: Parent: Child process 8368 exited successfully.
+[Sun Jun 04 07:33:33.187243 2023] [mpm_winnt:notice] [pid 5252:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Sun Jun 04 07:33:33.187243 2023] [mpm_winnt:notice] [pid 5252:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Sun Jun 04 07:33:33.187243 2023] [core:notice] [pid 5252:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Sun Jun 04 07:33:33.191281 2023] [mpm_winnt:notice] [pid 5252:tid 380] AH00418: Parent: Created child process 9036
+[Sun Jun 04 07:33:33.721764 2023] [mpm_winnt:notice] [pid 9036:tid 412] AH00354: Child: Starting 64 worker threads.
+[Fri Jun 09 14:20:14.434792 2023] [mpm_winnt:notice] [pid 5252:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Fri Jun 09 14:20:16.462444 2023] [mpm_winnt:notice] [pid 9036:tid 412] AH00364: Child: All worker threads have exited.
+[Fri Jun 09 14:20:16.591403 2023] [mpm_winnt:notice] [pid 5252:tid 380] AH00430: Parent: Child process 9036 exited successfully.
+[Sat Jun 10 07:34:54.169572 2023] [mpm_winnt:notice] [pid 5092:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Sat Jun 10 07:34:54.169572 2023] [mpm_winnt:notice] [pid 5092:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Sat Jun 10 07:34:54.169572 2023] [core:notice] [pid 5092:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Sat Jun 10 07:34:54.169572 2023] [mpm_winnt:notice] [pid 5092:tid 380] AH00418: Parent: Created child process 9152
+[Sat Jun 10 07:34:54.679570 2023] [mpm_winnt:notice] [pid 9152:tid 396] AH00354: Child: Starting 64 worker threads.
+[Sat Jun 10 16:56:18.924708 2023] [mpm_winnt:notice] [pid 5092:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sat Jun 10 16:56:20.989059 2023] [mpm_winnt:notice] [pid 9152:tid 396] AH00364: Child: All worker threads have exited.
+[Sat Jun 10 16:56:21.067165 2023] [mpm_winnt:notice] [pid 5092:tid 380] AH00430: Parent: Child process 9152 exited successfully.
+[Sat Jun 10 16:56:53.196869 2023] [mpm_winnt:notice] [pid 5208:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Sat Jun 10 16:56:53.196869 2023] [mpm_winnt:notice] [pid 5208:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Sat Jun 10 16:56:53.196869 2023] [core:notice] [pid 5208:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Sat Jun 10 16:56:53.205092 2023] [mpm_winnt:notice] [pid 5208:tid 380] AH00418: Parent: Created child process 9840
+[Sat Jun 10 16:56:54.085096 2023] [mpm_winnt:notice] [pid 9840:tid 396] AH00354: Child: Starting 64 worker threads.
+[Fri Jun 16 20:54:53.980099 2023] [mpm_winnt:notice] [pid 5208:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Fri Jun 16 20:54:56.030880 2023] [mpm_winnt:notice] [pid 9840:tid 396] AH00364: Child: All worker threads have exited.
+[Fri Jun 16 20:54:56.171462 2023] [mpm_winnt:notice] [pid 5208:tid 380] AH00430: Parent: Child process 9840 exited successfully.
+[Fri Jun 16 20:55:20.049232 2023] [mpm_winnt:notice] [pid 4672:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Fri Jun 16 20:55:20.049232 2023] [mpm_winnt:notice] [pid 4672:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Fri Jun 16 20:55:20.049232 2023] [core:notice] [pid 4672:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Fri Jun 16 20:55:20.053256 2023] [mpm_winnt:notice] [pid 4672:tid 380] AH00418: Parent: Created child process 7988
+[Fri Jun 16 20:55:20.920254 2023] [mpm_winnt:notice] [pid 7988:tid 432] AH00354: Child: Starting 64 worker threads.
+[Fri Jun 16 20:56:13.298428 2023] [mpm_winnt:notice] [pid 4672:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Fri Jun 16 20:56:15.308523 2023] [mpm_winnt:notice] [pid 7988:tid 432] AH00364: Child: All worker threads have exited.
+[Fri Jun 16 20:56:15.334597 2023] [mpm_winnt:notice] [pid 4672:tid 380] AH00430: Parent: Child process 7988 exited successfully.
+[Fri Jun 16 22:01:06.220917 2023] [mpm_winnt:notice] [pid 5488:tid 388] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Fri Jun 16 22:01:06.223791 2023] [mpm_winnt:notice] [pid 5488:tid 388] AH00456: Server built: Jan 15 2023 10:24:46
+[Fri Jun 16 22:01:06.223791 2023] [core:notice] [pid 5488:tid 388] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Fri Jun 16 22:01:06.226427 2023] [mpm_winnt:notice] [pid 5488:tid 388] AH00418: Parent: Created child process 9148
+[Fri Jun 16 22:01:07.007404 2023] [mpm_winnt:notice] [pid 9148:tid 420] AH00354: Child: Starting 64 worker threads.
+[Fri Jun 16 22:40:56.804173 2023] [mpm_winnt:notice] [pid 5488:tid 388] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Fri Jun 16 22:40:58.825151 2023] [mpm_winnt:notice] [pid 9148:tid 420] AH00364: Child: All worker threads have exited.
+[Fri Jun 16 22:40:58.888594 2023] [mpm_winnt:notice] [pid 5488:tid 388] AH00430: Parent: Child process 9148 exited successfully.
+[Fri Jun 16 23:27:30.462547 2023] [mpm_winnt:notice] [pid 5352:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Fri Jun 16 23:27:30.462547 2023] [mpm_winnt:notice] [pid 5352:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Fri Jun 16 23:27:30.462547 2023] [core:notice] [pid 5352:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Fri Jun 16 23:27:30.462547 2023] [mpm_winnt:notice] [pid 5352:tid 380] AH00418: Parent: Created child process 8972
+[Fri Jun 16 23:27:30.915649 2023] [mpm_winnt:notice] [pid 8972:tid 400] AH00354: Child: Starting 64 worker threads.
+[Sat Jun 17 01:08:11.517770 2023] [mpm_winnt:notice] [pid 5352:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sat Jun 17 01:08:13.520578 2023] [mpm_winnt:notice] [pid 8972:tid 400] AH00364: Child: All worker threads have exited.
+[Sat Jun 17 01:08:13.566449 2023] [mpm_winnt:notice] [pid 5352:tid 380] AH00430: Parent: Child process 8972 exited successfully.
+Starting the 'eRaporSMKWebSrv' service
+The 'eRaporSMKWebSrv' service is running.
+nt:notice] [pid 14320:tid 428] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Wed Jun 21 21:50:05.770854 2023] [mpm_winnt:notice] [pid 14320:tid 428] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Jun 21 21:50:05.770854 2023] [core:notice] [pid 14320:tid 428] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Jun 21 21:50:05.770854 2023] [mpm_winnt:notice] [pid 14320:tid 428] AH00418: Parent: Created child process 18660
+[Wed Jun 21 21:50:06.098937 2023] [mpm_winnt:notice] [pid 18660:tid 396] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 21 21:55:04.440852 2023] [mpm_winnt:notice] [pid 14320:tid 428] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 21 21:55:06.462394 2023] [mpm_winnt:notice] [pid 18660:tid 396] AH00364: Child: All worker threads have exited.
+[Wed Jun 21 21:55:06.493662 2023] [mpm_winnt:notice] [pid 14320:tid 428] AH00430: Parent: Child process 18660 exited successfully.
+[Wed Jun 21 22:22:55.343345 2023] [mpm_winnt:notice] [pid 17732:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Wed Jun 21 22:22:55.343345 2023] [mpm_winnt:notice] [pid 17732:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Jun 21 22:22:55.343345 2023] [core:notice] [pid 17732:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Jun 21 22:22:55.347643 2023] [mpm_winnt:notice] [pid 17732:tid 380] AH00418: Parent: Created child process 16080
+[Wed Jun 21 22:22:55.646611 2023] [mpm_winnt:notice] [pid 16080:tid 396] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 21 22:23:08.334381 2023] [mpm_winnt:notice] [pid 17732:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 21 22:23:10.339689 2023] [mpm_winnt:notice] [pid 16080:tid 396] AH00364: Child: All worker threads have exited.
+[Wed Jun 21 22:23:10.368329 2023] [mpm_winnt:notice] [pid 17732:tid 380] AH00430: Parent: Child process 16080 exited successfully.
+PHP Warning:  PHP Startup: Unable to load dynamic library 'curl' (tried: C:/eRaporSMK/php/ext\\curl (The specified module could not be found), C:/eRaporSMK/php/ext\\php_curl.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'intl' (tried: C:/eRaporSMK/php/ext\\intl (The specified module could not be found), C:/eRaporSMK/php/ext\\php_intl.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'openssl' (tried: C:/eRaporSMK/php/ext\\openssl (The specified module could not be found), C:/eRaporSMK/php/ext\\php_openssl.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'pdo_pgsql' (tried: C:/eRaporSMK/php/ext\\pdo_pgsql (The specified module could not be found), C:/eRaporSMK/php/ext\\php_pdo_pgsql.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'pgsql' (tried: C:/eRaporSMK/php/ext\\pgsql (The specified module could not be found), C:/eRaporSMK/php/ext\\php_pgsql.dll (The specified module could not be found)) in Unknown on line 0
+[Thu Sep 14 15:01:17.537058 2023] [mpm_winnt:notice] [pid 1704:tid 408] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.2.6 configured -- resuming normal operations
+[Thu Sep 14 15:01:17.537058 2023] [mpm_winnt:notice] [pid 1704:tid 408] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Sep 14 15:01:17.537058 2023] [core:notice] [pid 1704:tid 408] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Sep 14 15:01:17.539989 2023] [mpm_winnt:notice] [pid 1704:tid 408] AH00418: Parent: Created child process 19304
+PHP Warning:  PHP Startup: Unable to load dynamic library 'curl' (tried: C:/eRaporSMK/php/ext\\curl (The specified module could not be found), C:/eRaporSMK/php/ext\\php_curl.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'intl' (tried: C:/eRaporSMK/php/ext\\intl (The specified module could not be found), C:/eRaporSMK/php/ext\\php_intl.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'openssl' (tried: C:/eRaporSMK/php/ext\\openssl (The specified module could not be found), C:/eRaporSMK/php/ext\\php_openssl.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'pdo_pgsql' (tried: C:/eRaporSMK/php/ext\\pdo_pgsql (The specified module could not be found), C:/eRaporSMK/php/ext\\php_pdo_pgsql.dll (The specified module could not be found)) in Unknown on line 0
+PHP Warning:  PHP Startup: Unable to load dynamic library 'pgsql' (tried: C:/eRaporSMK/php/ext\\pgsql (The specified module could not be found), C:/eRaporSMK/php/ext\\php_pgsql.dll (The specified module could not be found)) in Unknown on line 0
+[Thu Sep 14 15:01:17.857149 2023] [mpm_winnt:notice] [pid 19304:tid 420] AH00354: Child: Starting 64 worker threads.
+[Thu Sep 14 15:21:10.156481 2023] [mpm_winnt:notice] [pid 1704:tid 408] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Sep 14 15:21:12.159057 2023] [mpm_winnt:notice] [pid 19304:tid 420] AH00364: Child: All worker threads have exited.
+[Thu Sep 14 15:21:12.193183 2023] [mpm_winnt:notice] [pid 1704:tid 408] AH00430: Parent: Child process 19304 exited successfully.
+[Thu Sep 14 15:41:12.322664 2023] [mpm_winnt:notice] [pid 7744:tid 428] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.0.30 configured -- resuming normal operations
+[Thu Sep 14 15:41:12.322664 2023] [mpm_winnt:notice] [pid 7744:tid 428] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Sep 14 15:41:12.322664 2023] [core:notice] [pid 7744:tid 428] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Sep 14 15:41:12.326585 2023] [mpm_winnt:notice] [pid 7744:tid 428] AH00418: Parent: Created child process 9200
+[Thu Sep 14 15:41:12.616403 2023] [mpm_winnt:notice] [pid 9200:tid 400] AH00354: Child: Starting 64 worker threads.
+[Thu Sep 14 15:42:28.877911 2023] [mpm_winnt:notice] [pid 7744:tid 428] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Sep 14 15:42:30.880319 2023] [mpm_winnt:notice] [pid 9200:tid 400] AH00364: Child: All worker threads have exited.
+[Thu Sep 14 15:42:30.906674 2023] [mpm_winnt:notice] [pid 7744:tid 428] AH00430: Parent: Child process 9200 exited successfully.
+PHP Warning:  PHP Startup: Unable to load dynamic library 'zip' (tried: C:/eRaporSMK/php/ext\\zip (The specified module could not be found), C:/eRaporSMK/php/ext\\php_zip.dll (The specified module could not be found)) in Unknown on line 0
+[Thu Sep 14 15:42:31.740169 2023] [mpm_winnt:notice] [pid 13188:tid 404] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.0.30 configured -- resuming normal operations
+[Thu Sep 14 15:42:31.740169 2023] [mpm_winnt:notice] [pid 13188:tid 404] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Sep 14 15:42:31.740169 2023] [core:notice] [pid 13188:tid 404] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Sep 14 15:42:31.744042 2023] [mpm_winnt:notice] [pid 13188:tid 404] AH00418: Parent: Created child process 19864
+PHP Warning:  PHP Startup: Unable to load dynamic library 'zip' (tried: C:/eRaporSMK/php/ext\\zip (The specified module could not be found), C:/eRaporSMK/php/ext\\php_zip.dll (The specified module could not be found)) in Unknown on line 0
+[Thu Sep 14 15:42:32.051158 2023] [mpm_winnt:notice] [pid 19864:tid 432] AH00354: Child: Starting 64 worker threads.
+[Thu Sep 14 15:47:56.787914 2023] [mpm_winnt:notice] [pid 13188:tid 404] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Sep 14 15:47:58.788734 2023] [mpm_winnt:notice] [pid 19864:tid 432] AH00364: Child: All worker threads have exited.
+[Thu Sep 14 15:47:58.844364 2023] [mpm_winnt:notice] [pid 13188:tid 404] AH00430: Parent: Child process 19864 exited successfully.
+[Thu Sep 14 15:52:42.772733 2023] [mpm_winnt:notice] [pid 7248:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Sep 14 15:52:42.772733 2023] [mpm_winnt:notice] [pid 7248:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Sep 14 15:52:42.772733 2023] [core:notice] [pid 7248:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Sep 14 15:52:42.775661 2023] [mpm_winnt:notice] [pid 7248:tid 380] AH00418: Parent: Created child process 18092
+[Thu Sep 14 15:52:43.067490 2023] [mpm_winnt:notice] [pid 18092:tid 404] AH00354: Child: Starting 64 worker threads.
+[Thu Sep 14 15:53:19.265951 2023] [mpm_winnt:notice] [pid 7248:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Sep 14 15:53:21.267762 2023] [mpm_winnt:notice] [pid 18092:tid 404] AH00364: Child: All worker threads have exited.
+[Thu Sep 14 15:53:21.294115 2023] [mpm_winnt:notice] [pid 7248:tid 380] AH00430: Parent: Child process 18092 exited successfully.
+[Thu Sep 14 15:53:22.129571 2023] [mpm_winnt:notice] [pid 2720:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Sep 14 15:53:22.129571 2023] [mpm_winnt:notice] [pid 2720:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Sep 14 15:53:22.129571 2023] [core:notice] [pid 2720:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Sep 14 15:53:22.133476 2023] [mpm_winnt:notice] [pid 2720:tid 380] AH00418: Parent: Created child process 20468
+[Thu Sep 14 15:53:22.447751 2023] [mpm_winnt:notice] [pid 20468:tid 404] AH00354: Child: Starting 64 worker threads.
+[Thu Sep 14 15:58:17.877988 2023] [mpm_winnt:notice] [pid 2720:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Sep 14 15:58:19.879220 2023] [mpm_winnt:notice] [pid 20468:tid 404] AH00364: Child: All worker threads have exited.
+[Thu Sep 14 15:58:19.914359 2023] [mpm_winnt:notice] [pid 2720:tid 380] AH00430: Parent: Child process 20468 exited successfully.
+[Mon Sep 25 17:19:24.460836 2023] [mpm_winnt:notice] [pid 23240:tid 392] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Mon Sep 25 17:19:24.460836 2023] [mpm_winnt:notice] [pid 23240:tid 392] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon Sep 25 17:19:24.460836 2023] [core:notice] [pid 23240:tid 392] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon Sep 25 17:19:24.463879 2023] [mpm_winnt:notice] [pid 23240:tid 392] AH00418: Parent: Created child process 12936
+[Mon Sep 25 17:19:24.733696 2023] [mpm_winnt:notice] [pid 12936:tid 396] AH00354: Child: Starting 64 worker threads.
+[Mon Sep 25 17:29:08.703281 2023] [mpm_winnt:notice] [pid 23240:tid 392] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Sep 25 17:29:10.705916 2023] [mpm_winnt:notice] [pid 12936:tid 396] AH00364: Child: All worker threads have exited.
+[Mon Sep 25 17:29:10.762602 2023] [mpm_winnt:notice] [pid 23240:tid 392] AH00430: Parent: Child process 12936 exited successfully.
+[Tue Sep 26 17:07:16.488265 2023] [mpm_winnt:notice] [pid 13112:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Sep 26 17:07:16.489499 2023] [mpm_winnt:notice] [pid 13112:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Sep 26 17:07:16.489499 2023] [core:notice] [pid 13112:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Sep 26 17:07:16.492495 2023] [mpm_winnt:notice] [pid 13112:tid 380] AH00418: Parent: Created child process 24212
+[Tue Sep 26 17:07:16.768763 2023] [mpm_winnt:notice] [pid 24212:tid 396] AH00354: Child: Starting 64 worker threads.
+[Wed Sep 27 10:15:31.348701 2023] [mpm_winnt:notice] [pid 13112:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Sep 27 10:15:33.367276 2023] [mpm_winnt:notice] [pid 24212:tid 396] AH00364: Child: All worker threads have exited.
+[Wed Sep 27 10:15:33.551886 2023] [mpm_winnt:notice] [pid 13112:tid 380] AH00430: Parent: Child process 24212 exited successfully.
+Starting the 'eRaporSMKWebSrv' service
+The 'eRaporSMKWebSrv' service is running.
+nt:notice] [pid 22160:tid 336] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Nov 28 15:23:49.935735 2023] [mpm_winnt:notice] [pid 22160:tid 336] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Nov 28 15:23:49.935735 2023] [core:notice] [pid 22160:tid 336] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Nov 28 15:23:49.944020 2023] [mpm_winnt:notice] [pid 22160:tid 336] AH00418: Parent: Created child process 17276
+[Tue Nov 28 15:23:50.536044 2023] [mpm_winnt:notice] [pid 17276:tid 336] AH00354: Child: Starting 64 worker threads.
+[Tue Nov 28 15:38:32.132895 2023] [php:error] [pid 17276:tid 1976] [client ::1:53832] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Hashing\\BcryptHasher.php on line 47, referer: http://localhost:8154/setting/users
+[Mon Dec 18 07:57:10.487211 2023] [mpm_winnt:notice] [pid 22160:tid 336] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Dec 18 07:57:12.505792 2023] [mpm_winnt:notice] [pid 17276:tid 336] AH00364: Child: All worker threads have exited.
+[Mon Dec 18 07:57:12.599501 2023] [mpm_winnt:notice] [pid 22160:tid 336] AH00430: Parent: Child process 17276 exited successfully.
+[Mon Dec 18 07:57:50.190920 2023] [mpm_winnt:notice] [pid 5812:tid 324] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Mon Dec 18 07:57:50.190920 2023] [mpm_winnt:notice] [pid 5812:tid 324] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon Dec 18 07:57:50.190920 2023] [core:notice] [pid 5812:tid 324] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon Dec 18 07:57:50.190920 2023] [mpm_winnt:notice] [pid 5812:tid 324] AH00418: Parent: Created child process 8152
+[Mon Dec 18 07:57:50.551631 2023] [mpm_winnt:notice] [pid 8152:tid 352] AH00354: Child: Starting 64 worker threads.
+[Mon Dec 18 08:17:13.749448 2023] [mpm_winnt:notice] [pid 5812:tid 324] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Dec 18 08:17:15.771207 2023] [mpm_winnt:notice] [pid 8152:tid 352] AH00364: Child: All worker threads have exited.
+[Mon Dec 18 08:17:15.867893 2023] [mpm_winnt:notice] [pid 5812:tid 324] AH00430: Parent: Child process 8152 exited successfully.
+[Mon Dec 18 08:17:19.119246 2023] [mpm_winnt:notice] [pid 3008:tid 324] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Mon Dec 18 08:17:19.119246 2023] [mpm_winnt:notice] [pid 3008:tid 324] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon Dec 18 08:17:19.119246 2023] [core:notice] [pid 3008:tid 324] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon Dec 18 08:17:19.122256 2023] [mpm_winnt:notice] [pid 3008:tid 324] AH00418: Parent: Created child process 17156
+[Mon Dec 18 08:17:19.342811 2023] [mpm_winnt:notice] [pid 17156:tid 336] AH00354: Child: Starting 64 worker threads.
+[Mon Dec 18 08:18:58.422177 2023] [mpm_winnt:notice] [pid 3008:tid 324] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Dec 18 08:19:00.436547 2023] [mpm_winnt:notice] [pid 17156:tid 336] AH00364: Child: All worker threads have exited.
+[Mon Dec 18 08:19:00.487706 2023] [mpm_winnt:notice] [pid 3008:tid 324] AH00430: Parent: Child process 17156 exited successfully.
+[Mon Dec 18 08:19:02.636414 2023] [mpm_winnt:notice] [pid 19932:tid 320] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Mon Dec 18 08:19:02.636414 2023] [mpm_winnt:notice] [pid 19932:tid 320] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon Dec 18 08:19:02.636414 2023] [core:notice] [pid 19932:tid 320] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon Dec 18 08:19:02.641414 2023] [mpm_winnt:notice] [pid 19932:tid 320] AH00418: Parent: Created child process 5468
+[Mon Dec 18 08:19:02.859293 2023] [mpm_winnt:notice] [pid 5468:tid 376] AH00354: Child: Starting 64 worker threads.
+[Mon Dec 18 08:20:11.525331 2023] [mpm_winnt:notice] [pid 19932:tid 320] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Dec 18 08:20:13.532653 2023] [mpm_winnt:notice] [pid 5468:tid 376] AH00364: Child: All worker threads have exited.
+[Mon Dec 18 08:20:13.588177 2023] [mpm_winnt:notice] [pid 19932:tid 320] AH00430: Parent: Child process 5468 exited successfully.
+[Mon Dec 18 08:20:15.757097 2023] [mpm_winnt:notice] [pid 10732:tid 348] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Mon Dec 18 08:20:15.757097 2023] [mpm_winnt:notice] [pid 10732:tid 348] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon Dec 18 08:20:15.757097 2023] [core:notice] [pid 10732:tid 348] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon Dec 18 08:20:15.759140 2023] [mpm_winnt:notice] [pid 10732:tid 348] AH00418: Parent: Created child process 14996
+[Mon Dec 18 08:20:15.976863 2023] [mpm_winnt:notice] [pid 14996:tid 336] AH00354: Child: Starting 64 worker threads.
+[Mon Dec 18 08:20:17.614313 2023] [core:alert] [pid 14996:tid 1248] [remote 127.0.0.1:50387] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:20:18.467345 2023] [core:alert] [pid 14996:tid 1252] [remote 127.0.0.1:50387] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:20:18.634554 2023] [core:alert] [pid 14996:tid 1104] [remote 127.0.0.1:50387] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:20:18.820226 2023] [core:alert] [pid 14996:tid 1204] [remote 127.0.0.1:50387] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:20:19.012473 2023] [core:alert] [pid 14996:tid 1108] [remote 127.0.0.1:50387] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:20:29.289036 2023] [core:alert] [pid 14996:tid 1144] [remote ::1:50402] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:20:29.312036 2023] [core:alert] [pid 14996:tid 1176] [remote ::1:50402] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:20:30.891007 2023] [core:alert] [pid 14996:tid 1220] [remote ::1:50402] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:20:30.902015 2023] [core:alert] [pid 14996:tid 1120] [remote ::1:50402] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:20:31.316021 2023] [core:alert] [pid 14996:tid 1244] [remote ::1:50402] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:20:31.327528 2023] [core:alert] [pid 14996:tid 1116] [remote ::1:50402] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:20:31.491903 2023] [core:alert] [pid 14996:tid 1224] [remote ::1:50402] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:20:31.500054 2023] [core:alert] [pid 14996:tid 1260] [remote ::1:50402] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:20:31.659569 2023] [core:alert] [pid 14996:tid 1164] [remote ::1:50402] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:20:31.669564 2023] [core:alert] [pid 14996:tid 1240] [remote ::1:50402] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:20:31.827380 2023] [core:alert] [pid 14996:tid 1236] [remote ::1:50402] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:20:31.838378 2023] [core:alert] [pid 14996:tid 1268] [remote ::1:50402] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:20:31.995485 2023] [core:alert] [pid 14996:tid 1256] [remote ::1:50402] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:20:32.006560 2023] [core:alert] [pid 14996:tid 1132] [remote ::1:50402] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:22:46.873518 2023] [core:alert] [pid 14996:tid 1168] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:22:46.885551 2023] [core:alert] [pid 14996:tid 1264] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:22:47.370674 2023] [core:alert] [pid 14996:tid 1180] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:22:47.381041 2023] [core:alert] [pid 14996:tid 1184] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:22:47.627741 2023] [core:alert] [pid 14996:tid 1196] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:22:47.636741 2023] [core:alert] [pid 14996:tid 1136] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:22:47.803665 2023] [core:alert] [pid 14996:tid 1172] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:22:47.814641 2023] [core:alert] [pid 14996:tid 1272] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:22:47.987477 2023] [core:alert] [pid 14996:tid 1200] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:22:47.996198 2023] [core:alert] [pid 14996:tid 1276] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:22:48.147446 2023] [core:alert] [pid 14996:tid 1288] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:22:48.157469 2023] [core:alert] [pid 14996:tid 1284] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:22:48.323696 2023] [core:alert] [pid 14996:tid 1304] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:22:48.334697 2023] [core:alert] [pid 14996:tid 1212] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:22:48.492204 2023] [core:alert] [pid 14996:tid 1140] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:22:48.504112 2023] [core:alert] [pid 14996:tid 1316] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:22:48.645318 2023] [core:alert] [pid 14996:tid 1216] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:22:48.656812 2023] [core:alert] [pid 14996:tid 1296] [remote ::1:50430] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:22:51.812943 2023] [mpm_winnt:notice] [pid 10732:tid 348] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Dec 18 08:22:53.818599 2023] [mpm_winnt:notice] [pid 14996:tid 336] AH00364: Child: All worker threads have exited.
+[Mon Dec 18 08:22:53.863177 2023] [mpm_winnt:notice] [pid 10732:tid 348] AH00430: Parent: Child process 14996 exited successfully.
+[Mon Dec 18 08:22:56.056624 2023] [mpm_winnt:notice] [pid 3380:tid 320] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Mon Dec 18 08:22:56.056624 2023] [mpm_winnt:notice] [pid 3380:tid 320] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon Dec 18 08:22:56.056624 2023] [core:notice] [pid 3380:tid 320] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon Dec 18 08:22:56.058623 2023] [mpm_winnt:notice] [pid 3380:tid 320] AH00418: Parent: Created child process 1416
+[Mon Dec 18 08:22:56.277433 2023] [mpm_winnt:notice] [pid 1416:tid 356] AH00354: Child: Starting 64 worker threads.
+[Mon Dec 18 08:23:06.109752 2023] [core:alert] [pid 1416:tid 1236] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:23:06.121750 2023] [core:alert] [pid 1416:tid 1132] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:23:06.540659 2023] [core:alert] [pid 1416:tid 1224] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:23:06.554685 2023] [core:alert] [pid 1416:tid 1368] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:23:06.724763 2023] [core:alert] [pid 1416:tid 1364] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:23:06.736480 2023] [core:alert] [pid 1416:tid 1256] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:23:06.892668 2023] [core:alert] [pid 1416:tid 1120] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:23:06.905665 2023] [core:alert] [pid 1416:tid 1220] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:23:07.067249 2023] [core:alert] [pid 1416:tid 1136] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:23:07.080504 2023] [core:alert] [pid 1416:tid 1244] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:23:07.228293 2023] [core:alert] [pid 1416:tid 1116] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:23:07.240320 2023] [core:alert] [pid 1416:tid 1260] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:23:07.386277 2023] [core:alert] [pid 1416:tid 1140] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:23:07.399822 2023] [core:alert] [pid 1416:tid 1148] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:23:07.547694 2023] [core:alert] [pid 1416:tid 1104] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here
+[Mon Dec 18 08:23:07.560495 2023] [core:alert] [pid 1416:tid 1252] [remote ::1:50437] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://localhost:447/
+[Mon Dec 18 08:23:46.823042 2023] [core:alert] [pid 1416:tid 1916] [client ::1:50453] C:/eRaporSMK/dataweb/public/.htaccess: Options not allowed here, referer: https://rapor.smkm2banjarsari.sch.id/login
+[Mon Dec 18 08:25:17.238346 2023] [mpm_winnt:notice] [pid 3380:tid 320] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Dec 18 08:25:19.248490 2023] [mpm_winnt:notice] [pid 1416:tid 356] AH00364: Child: All worker threads have exited.
+[Mon Dec 18 08:25:19.316475 2023] [mpm_winnt:notice] [pid 3380:tid 320] AH00430: Parent: Child process 1416 exited successfully.
+[Mon Dec 18 08:25:21.479388 2023] [mpm_winnt:notice] [pid 10768:tid 156] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Mon Dec 18 08:25:21.479388 2023] [mpm_winnt:notice] [pid 10768:tid 156] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon Dec 18 08:25:21.479388 2023] [core:notice] [pid 10768:tid 156] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon Dec 18 08:25:21.482387 2023] [mpm_winnt:notice] [pid 10768:tid 156] AH00418: Parent: Created child process 20048
+[Mon Dec 18 08:25:21.705277 2023] [mpm_winnt:notice] [pid 20048:tid 356] AH00354: Child: Starting 64 worker threads.
+[Thu Jan 11 10:35:12.860660 2024] [mpm_winnt:notice] [pid 10768:tid 156] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Jan 11 10:35:14.877988 2024] [mpm_winnt:notice] [pid 20048:tid 356] AH00364: Child: All worker threads have exited.
+[Thu Jan 11 10:35:15.096534 2024] [mpm_winnt:notice] [pid 10768:tid 156] AH00430: Parent: Child process 20048 exited successfully.
+[Thu Jan 11 10:35:49.973559 2024] [mpm_winnt:notice] [pid 5472:tid 360] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Jan 11 10:35:49.973559 2024] [mpm_winnt:notice] [pid 5472:tid 360] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Jan 11 10:35:49.973559 2024] [core:notice] [pid 5472:tid 360] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Jan 11 10:35:49.973559 2024] [mpm_winnt:notice] [pid 5472:tid 360] AH00418: Parent: Created child process 8084
+[Thu Jan 11 10:35:50.586241 2024] [mpm_winnt:notice] [pid 8084:tid 392] AH00354: Child: Starting 64 worker threads.
+[Thu Jan 11 10:36:23.302078 2024] [mpm_winnt:notice] [pid 5472:tid 360] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Jan 11 10:36:25.319660 2024] [mpm_winnt:notice] [pid 8084:tid 392] AH00364: Child: All worker threads have exited.
+[Thu Jan 11 10:36:25.350898 2024] [mpm_winnt:notice] [pid 5472:tid 360] AH00430: Parent: Child process 8084 exited successfully.
+[Mon Jan 15 08:23:06.559348 2024] [mpm_winnt:notice] [pid 5864:tid 360] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Mon Jan 15 08:23:06.559348 2024] [mpm_winnt:notice] [pid 5864:tid 360] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon Jan 15 08:23:06.559348 2024] [core:notice] [pid 5864:tid 360] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon Jan 15 08:23:06.575018 2024] [mpm_winnt:notice] [pid 5864:tid 360] AH00418: Parent: Created child process 10160
+[Mon Jan 15 08:23:08.724235 2024] [mpm_winnt:notice] [pid 10160:tid 360] AH00354: Child: Starting 64 worker threads.
+[Mon Jan 15 10:24:30.307280 2024] [mpm_winnt:notice] [pid 5864:tid 360] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Jan 15 10:24:32.327381 2024] [mpm_winnt:notice] [pid 10160:tid 360] AH00364: Child: All worker threads have exited.
+[Mon Jan 15 10:24:32.358469 2024] [mpm_winnt:notice] [pid 5864:tid 360] AH00430: Parent: Child process 10160 exited successfully.
+[Mon Jan 15 10:25:06.454611 2024] [mpm_winnt:notice] [pid 5448:tid 352] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Mon Jan 15 10:25:06.454611 2024] [mpm_winnt:notice] [pid 5448:tid 352] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon Jan 15 10:25:06.454611 2024] [core:notice] [pid 5448:tid 352] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon Jan 15 10:25:06.454611 2024] [mpm_winnt:notice] [pid 5448:tid 352] AH00418: Parent: Created child process 7612
+[Mon Jan 15 10:25:07.254750 2024] [mpm_winnt:notice] [pid 7612:tid 396] AH00354: Child: Starting 64 worker threads.
+[Thu Feb 15 04:45:23.455017 2024] [mpm_winnt:notice] [pid 5448:tid 352] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Feb 15 04:45:25.475122 2024] [mpm_winnt:notice] [pid 7612:tid 396] AH00364: Child: All worker threads have exited.
+[Thu Feb 15 04:45:25.584365 2024] [mpm_winnt:notice] [pid 5448:tid 352] AH00430: Parent: Child process 7612 exited successfully.
+[Thu Feb 15 04:45:59.208171 2024] [mpm_winnt:notice] [pid 5276:tid 360] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Feb 15 04:45:59.208171 2024] [mpm_winnt:notice] [pid 5276:tid 360] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Feb 15 04:45:59.208171 2024] [core:notice] [pid 5276:tid 360] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Feb 15 04:45:59.208171 2024] [mpm_winnt:notice] [pid 5276:tid 360] AH00418: Parent: Created child process 7620
+[Thu Feb 15 04:45:59.710543 2024] [mpm_winnt:notice] [pid 7620:tid 360] AH00354: Child: Starting 64 worker threads.
+[Thu Feb 15 04:46:45.079318 2024] [mpm_winnt:notice] [pid 5276:tid 360] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Feb 15 04:46:47.099381 2024] [mpm_winnt:notice] [pid 7620:tid 360] AH00364: Child: All worker threads have exited.
+[Thu Feb 15 04:46:47.130580 2024] [mpm_winnt:notice] [pid 5276:tid 360] AH00430: Parent: Child process 7620 exited successfully.
+[Thu Feb 15 04:47:16.571910 2024] [mpm_winnt:notice] [pid 5552:tid 360] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Feb 15 04:47:16.571910 2024] [mpm_winnt:notice] [pid 5552:tid 360] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Feb 15 04:47:16.571910 2024] [core:notice] [pid 5552:tid 360] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Feb 15 04:47:16.571910 2024] [mpm_winnt:notice] [pid 5552:tid 360] AH00418: Parent: Created child process 8168
+[Thu Feb 15 04:47:17.011513 2024] [mpm_winnt:notice] [pid 8168:tid 348] AH00354: Child: Starting 64 worker threads.
+[Sat Feb 17 09:59:29.357428 2024] [mpm_winnt:notice] [pid 5552:tid 360] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sat Feb 17 09:59:31.374918 2024] [mpm_winnt:notice] [pid 8168:tid 348] AH00364: Child: All worker threads have exited.
+[Sat Feb 17 09:59:31.405967 2024] [mpm_winnt:notice] [pid 5552:tid 360] AH00430: Parent: Child process 8168 exited successfully.
+[Sat Feb 17 10:00:07.499947 2024] [mpm_winnt:notice] [pid 5396:tid 368] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Sat Feb 17 10:00:07.499947 2024] [mpm_winnt:notice] [pid 5396:tid 368] AH00456: Server built: Jan 15 2023 10:24:46
+[Sat Feb 17 10:00:07.499947 2024] [core:notice] [pid 5396:tid 368] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Sat Feb 17 10:00:07.499947 2024] [mpm_winnt:notice] [pid 5396:tid 368] AH00418: Parent: Created child process 7516
+[Sat Feb 17 10:00:08.425999 2024] [mpm_winnt:notice] [pid 7516:tid 360] AH00354: Child: Starting 64 worker threads.
+[Sat Feb 17 10:00:10.674996 2024] [mpm_winnt:notice] [pid 5396:tid 368] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sat Feb 17 10:00:12.710024 2024] [mpm_winnt:notice] [pid 7516:tid 360] AH00364: Child: All worker threads have exited.
+[Sat Feb 17 10:00:12.741266 2024] [mpm_winnt:notice] [pid 5396:tid 368] AH00430: Parent: Child process 7516 exited successfully.
+[Sat Feb 17 11:22:58.629866 2024] [mpm_winnt:notice] [pid 6736:tid 340] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Sat Feb 17 11:22:58.629866 2024] [mpm_winnt:notice] [pid 6736:tid 340] AH00456: Server built: Jan 15 2023 10:24:46
+[Sat Feb 17 11:22:58.629866 2024] [core:notice] [pid 6736:tid 340] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Sat Feb 17 11:22:58.645496 2024] [mpm_winnt:notice] [pid 6736:tid 340] AH00418: Parent: Created child process 10700
+[Sat Feb 17 11:23:00.857616 2024] [mpm_winnt:notice] [pid 10700:tid 224] AH00354: Child: Starting 64 worker threads.
+[Tue Feb 27 14:14:50.790499 2024] [core:warn] [pid 7004:tid 352] AH00098: pid file C:/eRaporSMK/webserver/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Feb 27 14:14:51.041301 2024] [mpm_winnt:notice] [pid 7004:tid 352] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Feb 27 14:14:51.041301 2024] [mpm_winnt:notice] [pid 7004:tid 352] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Feb 27 14:14:51.041301 2024] [core:notice] [pid 7004:tid 352] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Feb 27 14:14:51.056927 2024] [mpm_winnt:notice] [pid 7004:tid 352] AH00418: Parent: Created child process 10252
+[Tue Feb 27 14:14:52.014396 2024] [mpm_winnt:notice] [pid 10252:tid 384] AH00354: Child: Starting 64 worker threads.
+[Fri Mar 01 16:26:39.635003 2024] [mpm_winnt:notice] [pid 7004:tid 352] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Fri Mar 01 16:26:41.654094 2024] [mpm_winnt:notice] [pid 10252:tid 384] AH00364: Child: All worker threads have exited.
+[Fri Mar 01 16:26:41.685232 2024] [mpm_winnt:notice] [pid 7004:tid 352] AH00430: Parent: Child process 10252 exited successfully.
+[Sat Mar 02 07:15:25.904846 2024] [mpm_winnt:notice] [pid 6952:tid 332] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Sat Mar 02 07:15:25.904846 2024] [mpm_winnt:notice] [pid 6952:tid 332] AH00456: Server built: Jan 15 2023 10:24:46
+[Sat Mar 02 07:15:25.904846 2024] [core:notice] [pid 6952:tid 332] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Sat Mar 02 07:15:25.904846 2024] [mpm_winnt:notice] [pid 6952:tid 332] AH00418: Parent: Created child process 10344
+[Sat Mar 02 07:15:26.830384 2024] [mpm_winnt:notice] [pid 10344:tid 388] AH00354: Child: Starting 64 worker threads.
+[Wed Mar 06 08:35:17.021229 2024] [mpm_winnt:notice] [pid 6952:tid 332] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Mar 06 08:35:19.039384 2024] [mpm_winnt:notice] [pid 10344:tid 388] AH00364: Child: All worker threads have exited.
+[Wed Mar 06 08:35:19.070573 2024] [mpm_winnt:notice] [pid 6952:tid 332] AH00430: Parent: Child process 10344 exited successfully.
+[Wed Mar 06 08:35:54.586967 2024] [mpm_winnt:notice] [pid 5644:tid 340] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Mar 06 08:35:54.586967 2024] [mpm_winnt:notice] [pid 5644:tid 340] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Mar 06 08:35:54.586967 2024] [core:notice] [pid 5644:tid 340] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Mar 06 08:35:54.602597 2024] [mpm_winnt:notice] [pid 5644:tid 340] AH00418: Parent: Created child process 7096
+[Wed Mar 06 08:35:55.544437 2024] [mpm_winnt:notice] [pid 7096:tid 380] AH00354: Child: Starting 64 worker threads.
+[Mon Mar 18 10:10:13.383830 2024] [mpm_winnt:notice] [pid 5644:tid 340] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Mar 18 10:10:15.402083 2024] [mpm_winnt:notice] [pid 7096:tid 380] AH00364: Child: All worker threads have exited.
+[Mon Mar 18 10:10:15.511306 2024] [mpm_winnt:notice] [pid 5644:tid 340] AH00430: Parent: Child process 7096 exited successfully.
+[Mon Mar 18 10:10:47.556787 2024] [mpm_winnt:notice] [pid 5284:tid 152] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Mon Mar 18 10:10:47.556787 2024] [mpm_winnt:notice] [pid 5284:tid 152] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon Mar 18 10:10:47.556787 2024] [core:notice] [pid 5284:tid 152] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon Mar 18 10:10:47.556787 2024] [mpm_winnt:notice] [pid 5284:tid 152] AH00418: Parent: Created child process 8156
+[Mon Mar 18 10:10:48.121375 2024] [mpm_winnt:notice] [pid 8156:tid 416] AH00354: Child: Starting 64 worker threads.
+[Thu Mar 21 15:00:09.591883 2024] [php:error] [pid 8156:tid 1892] [client ::1:51714] PHP Fatal error:  Uncaught RuntimeException: A facade root has not been set. in C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Support\\Facades\\Facade.php:335\nStack trace:\n#0 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\RegisterErrorViewPaths.php(18): Illuminate\\Support\\Facades\\Facade::__callStatic()\n#1 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\Handler.php(642): Illuminate\\Foundation\\Exceptions\\RegisterErrorViewPaths->__invoke()\n#2 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\Handler.php(623): Illuminate\\Foundation\\Exceptions\\Handler->registerErrorViewPaths()\n#3 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\Handler.php(554): Illuminate\\Foundation\\Exceptions\\Handler->renderHttpException()\n#4 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\Handler.php(460): Illuminate\\Foundation\\Exceptions\\Handler->prepareResponse()\n#5 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\Handler.php(377): Illuminate\\Foundation\\Exceptions\\Handler->renderExceptionResponse()\n#6 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Bootstrap\\HandleExceptions.php(233): Illuminate\\Foundation\\Exceptions\\Handler->render()\n#7 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Bootstrap\\HandleExceptions.php(210): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->renderHttpResponse()\n#8 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Bootstrap\\HandleExceptions.php(270): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleException()\n#9 [internal function]: Illuminate\\Foundation\\Bootstrap\\HandleExceptions->Illuminate\\Foundation\\Bootstrap\\{closure}()\n#10 {main}\n  thrown in C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Support\\Facades\\Facade.php on line 335
+[Thu Mar 21 15:00:09.610311 2024] [php:error] [pid 8156:tid 1892] [client ::1:51714] PHP Fatal error:  Uncaught RuntimeException: A facade root has not been set. in C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Support\\Facades\\Facade.php:335\nStack trace:\n#0 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\RegisterErrorViewPaths.php(18): Illuminate\\Support\\Facades\\Facade::__callStatic()\n#1 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\Handler.php(642): Illuminate\\Foundation\\Exceptions\\RegisterErrorViewPaths->__invoke()\n#2 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\Handler.php(623): Illuminate\\Foundation\\Exceptions\\Handler->registerErrorViewPaths()\n#3 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\Handler.php(554): Illuminate\\Foundation\\Exceptions\\Handler->renderHttpException()\n#4 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\Handler.php(460): Illuminate\\Foundation\\Exceptions\\Handler->prepareResponse()\n#5 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\Handler.php(377): Illuminate\\Foundation\\Exceptions\\Handler->renderExceptionResponse()\n#6 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Bootstrap\\HandleExceptions.php(233): Illuminate\\Foundation\\Exceptions\\Handler->render()\n#7 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Bootstrap\\HandleExceptions.php(210): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->renderHttpResponse()\n#8 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Bootstrap\\HandleExceptions.php(246): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleException()\n#9 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Bootstrap\\HandleExceptions.php(270): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleShutdown()\n#10 [internal function]: Illuminate\\Foundation\\Bootstrap\\HandleExceptions->Illuminate\\Foundation\\Bootstrap\\{closure}()\n#11 {main}\n  thrown in C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Support\\Facades\\Facade.php on line 335
+[Wed Apr 17 08:17:17.203251 2024] [mpm_winnt:notice] [pid 5284:tid 152] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Apr 17 08:17:19.224246 2024] [mpm_winnt:notice] [pid 8156:tid 416] AH00364: Child: All worker threads have exited.
+[Wed Apr 17 08:17:19.286827 2024] [mpm_winnt:notice] [pid 5284:tid 152] AH00430: Parent: Child process 8156 exited successfully.
+[Wed Apr 17 08:17:55.226785 2024] [mpm_winnt:notice] [pid 5372:tid 340] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Apr 17 08:17:55.226785 2024] [mpm_winnt:notice] [pid 5372:tid 340] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Apr 17 08:17:55.226785 2024] [core:notice] [pid 5372:tid 340] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Apr 17 08:17:55.226785 2024] [mpm_winnt:notice] [pid 5372:tid 340] AH00418: Parent: Created child process 7580
+[Wed Apr 17 08:17:56.121084 2024] [mpm_winnt:notice] [pid 7580:tid 360] AH00354: Child: Starting 64 worker threads.
+[Wed Apr 17 08:18:40.163427 2024] [mpm_winnt:notice] [pid 5372:tid 340] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Apr 17 08:18:42.180055 2024] [mpm_winnt:notice] [pid 7580:tid 360] AH00364: Child: All worker threads have exited.
+[Wed Apr 17 08:18:42.211195 2024] [mpm_winnt:notice] [pid 5372:tid 340] AH00430: Parent: Child process 7580 exited successfully.
+[Wed Apr 17 08:19:15.709154 2024] [mpm_winnt:notice] [pid 5412:tid 344] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Apr 17 08:19:15.709154 2024] [mpm_winnt:notice] [pid 5412:tid 344] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Apr 17 08:19:15.709154 2024] [core:notice] [pid 5412:tid 344] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Apr 17 08:19:15.709154 2024] [mpm_winnt:notice] [pid 5412:tid 344] AH00418: Parent: Created child process 8120
+[Wed Apr 17 08:19:16.242476 2024] [mpm_winnt:notice] [pid 8120:tid 356] AH00354: Child: Starting 64 worker threads.
+[Tue Apr 23 08:16:20.497503 2024] [core:warn] [pid 21820:tid 168] AH00098: pid file C:/eRaporSMK/webserver/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Apr 23 08:16:20.853945 2024] [mpm_winnt:notice] [pid 21820:tid 168] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Apr 23 08:16:20.853945 2024] [mpm_winnt:notice] [pid 21820:tid 168] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Apr 23 08:16:20.853945 2024] [core:notice] [pid 21820:tid 168] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Apr 23 08:16:20.855961 2024] [mpm_winnt:notice] [pid 21820:tid 168] AH00418: Parent: Created child process 11892
+[Tue Apr 23 08:16:21.073954 2024] [mpm_winnt:notice] [pid 11892:tid 380] AH00354: Child: Starting 64 worker threads.
+[Wed Apr 24 09:03:12.465120 2024] [mpm_winnt:notice] [pid 21820:tid 168] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Apr 24 09:03:14.479726 2024] [mpm_winnt:notice] [pid 11892:tid 380] AH00364: Child: All worker threads have exited.
+[Wed Apr 24 09:03:14.569810 2024] [mpm_winnt:notice] [pid 21820:tid 168] AH00430: Parent: Child process 11892 exited successfully.
+[Wed Apr 24 09:03:25.556281 2024] [mpm_winnt:notice] [pid 24180:tid 352] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Apr 24 09:03:25.556281 2024] [mpm_winnt:notice] [pid 24180:tid 352] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Apr 24 09:03:25.556281 2024] [core:notice] [pid 24180:tid 352] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Apr 24 09:03:25.559282 2024] [mpm_winnt:notice] [pid 24180:tid 352] AH00418: Parent: Created child process 3544
+[Wed Apr 24 09:03:25.778280 2024] [mpm_winnt:notice] [pid 3544:tid 392] AH00354: Child: Starting 64 worker threads.
+[Wed May 15 11:02:25.310092 2024] [mpm_winnt:notice] [pid 24180:tid 352] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed May 15 11:02:27.329800 2024] [mpm_winnt:notice] [pid 3544:tid 392] AH00364: Child: All worker threads have exited.
+[Wed May 15 11:02:27.423186 2024] [mpm_winnt:notice] [pid 24180:tid 352] AH00430: Parent: Child process 3544 exited successfully.
+[Wed May 15 11:03:03.242858 2024] [mpm_winnt:notice] [pid 5316:tid 364] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed May 15 11:03:03.242858 2024] [mpm_winnt:notice] [pid 5316:tid 364] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed May 15 11:03:03.242858 2024] [core:notice] [pid 5316:tid 364] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed May 15 11:03:03.242858 2024] [mpm_winnt:notice] [pid 5316:tid 364] AH00418: Parent: Created child process 8480
+[Wed May 15 11:03:03.947906 2024] [mpm_winnt:notice] [pid 8480:tid 356] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 04 06:39:53.433819 2024] [mpm_winnt:notice] [pid 5316:tid 364] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 04 06:39:55.452106 2024] [mpm_winnt:notice] [pid 8480:tid 356] AH00364: Child: All worker threads have exited.
+[Tue Jun 04 06:39:55.530089 2024] [mpm_winnt:notice] [pid 5316:tid 364] AH00430: Parent: Child process 8480 exited successfully.
+[Tue Jun 04 06:40:54.634314 2024] [mpm_winnt:notice] [pid 7208:tid 160] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Jun 04 06:40:54.634314 2024] [mpm_winnt:notice] [pid 7208:tid 160] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Jun 04 06:40:54.634314 2024] [core:notice] [pid 7208:tid 160] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Jun 04 06:40:54.639963 2024] [mpm_winnt:notice] [pid 7208:tid 160] AH00418: Parent: Created child process 11724
+[Tue Jun 04 06:40:58.409573 2024] [mpm_winnt:notice] [pid 11724:tid 356] AH00354: Child: Starting 64 worker threads.
+[Thu Jun 20 07:40:01.269774 2024] [php:error] [pid 11724:tid 1908] [client ::1:63739] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in C:\\eRaporSMK\\dataweb\\vendor\\santigarcor\\laratrust\\src\\Traits\\LaratrustHasEvents.php on line 144, referer: http://localhost:8154/referensi/rombongan-belajar
+[Thu Jun 20 08:04:45.960044 2024] [mpm_winnt:notice] [pid 7208:tid 160] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Jun 20 08:04:47.982274 2024] [mpm_winnt:notice] [pid 11724:tid 356] AH00364: Child: All worker threads have exited.
+[Thu Jun 20 08:04:48.028978 2024] [mpm_winnt:notice] [pid 7208:tid 160] AH00430: Parent: Child process 11724 exited successfully.
+[Thu Jun 20 08:05:25.850064 2024] [mpm_winnt:notice] [pid 5836:tid 352] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Jun 20 08:05:25.850064 2024] [mpm_winnt:notice] [pid 5836:tid 352] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Jun 20 08:05:25.850064 2024] [core:notice] [pid 5836:tid 352] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Jun 20 08:05:25.850064 2024] [mpm_winnt:notice] [pid 5836:tid 352] AH00418: Parent: Created child process 7356
+[Thu Jun 20 08:05:26.258354 2024] [mpm_winnt:notice] [pid 7356:tid 184] AH00354: Child: Starting 64 worker threads.
+[Thu Jun 20 08:06:12.029367 2024] [mpm_winnt:notice] [pid 5836:tid 352] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Jun 20 08:06:14.047221 2024] [mpm_winnt:notice] [pid 7356:tid 184] AH00364: Child: All worker threads have exited.
+[Thu Jun 20 08:06:14.078635 2024] [mpm_winnt:notice] [pid 5836:tid 352] AH00430: Parent: Child process 7356 exited successfully.
+[Thu Jun 20 08:07:05.065081 2024] [mpm_winnt:notice] [pid 7396:tid 352] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Jun 20 08:07:05.065081 2024] [mpm_winnt:notice] [pid 7396:tid 352] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Jun 20 08:07:05.065081 2024] [core:notice] [pid 7396:tid 352] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Jun 20 08:07:05.065081 2024] [mpm_winnt:notice] [pid 7396:tid 352] AH00418: Parent: Created child process 10808
+[Thu Jun 20 08:07:05.475363 2024] [mpm_winnt:notice] [pid 10808:tid 368] AH00354: Child: Starting 64 worker threads.
+[Thu Jun 20 08:34:26.279587 2024] [core:warn] [pid 11496:tid 364] AH00098: pid file C:/eRaporSMK/webserver/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Jun 20 08:34:26.692337 2024] [mpm_winnt:notice] [pid 11496:tid 364] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Jun 20 08:34:26.692337 2024] [mpm_winnt:notice] [pid 11496:tid 364] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Jun 20 08:34:26.692337 2024] [core:notice] [pid 11496:tid 364] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Jun 20 08:34:26.696355 2024] [mpm_winnt:notice] [pid 11496:tid 364] AH00418: Parent: Created child process 20808
+[Thu Jun 20 08:34:26.912148 2024] [mpm_winnt:notice] [pid 20808:tid 368] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 25 21:04:45.401502 2024] [php:error] [pid 20808:tid 1920] [client ::1:62356] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/penilaian/capaian-kompetensi
+[Tue Jun 25 21:04:55.622983 2024] [php:error] [pid 20808:tid 1920] [client ::1:62359] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/penilaian/nilai-akhir
+[Tue Jun 25 21:05:06.453507 2024] [php:error] [pid 20808:tid 1944] [client ::1:62369] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:06.702590 2024] [php:error] [pid 20808:tid 1920] [client ::1:62362] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:08.320457 2024] [php:error] [pid 20808:tid 1828] [client ::1:62371] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/penilaian/capaian-kompetensi
+[Tue Jun 25 21:05:13.615836 2024] [php:error] [pid 20808:tid 1848] [client ::1:62368] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/referensi/rombongan-belajar
+[Tue Jun 25 21:05:19.190618 2024] [php:error] [pid 20808:tid 1848] [client ::1:62378] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:19.219894 2024] [php:error] [pid 20808:tid 1828] [client ::1:62380] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:20.390626 2024] [php:error] [pid 20808:tid 1828] [client ::1:62383] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/penilaian/nilai-akhir
+[Tue Jun 25 21:05:21.950125 2024] [php:error] [pid 20808:tid 1848] [client ::1:62387] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:21.961648 2024] [php:error] [pid 20808:tid 1828] [client ::1:62385] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:25.031974 2024] [php:error] [pid 20808:tid 1828] [client ::1:62391] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:25.090394 2024] [php:error] [pid 20808:tid 1848] [client ::1:62393] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:26.375491 2024] [php:error] [pid 20808:tid 1848] [client ::1:62396] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:30.832281 2024] [php:error] [pid 20808:tid 1848] [client ::1:62400] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:34.196444 2024] [php:error] [pid 20808:tid 1848] [client ::1:62403] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:35.665270 2024] [php:error] [pid 20808:tid 1848] [client ::1:62406] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/penilaian/nilai-akhir
+[Tue Jun 25 21:05:37.661809 2024] [php:error] [pid 20808:tid 1848] [client ::1:62408] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:41.832422 2024] [php:error] [pid 20808:tid 1848] [client ::1:62411] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:42.770486 2024] [php:error] [pid 20808:tid 1828] [client ::1:62414] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:42.857415 2024] [php:error] [pid 20808:tid 1848] [client ::1:62415] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:47.955251 2024] [php:error] [pid 20808:tid 1848] [client ::1:62418] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:05:58.615940 2024] [php:error] [pid 20808:tid 1848] [client ::1:62423] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/penilaian/capaian-kompetensi
+[Tue Jun 25 21:06:28.128492 2024] [php:error] [pid 20808:tid 1848] [client ::1:62426] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:06:57.148581 2024] [php:error] [pid 20808:tid 1860] [client ::1:62438] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:07:10.245073 2024] [php:error] [pid 20808:tid 1888] [client ::1:62443] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/penilaian/nilai-akhir
+[Tue Jun 25 21:07:25.629004 2024] [php:error] [pid 20808:tid 1888] [client ::1:62447] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/penilaian/capaian-kompetensi
+[Tue Jun 25 21:07:39.374917 2024] [php:error] [pid 20808:tid 1848] [client ::1:62453] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:07:41.821038 2024] [php:error] [pid 20808:tid 1828] [client ::1:62452] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:07:44.569233 2024] [php:error] [pid 20808:tid 1860] [client ::1:62450] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:07:51.653119 2024] [php:error] [pid 20808:tid 1860] [client ::1:62459] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:08:36.813779 2024] [php:error] [pid 20808:tid 1888] [client ::1:62460] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:08:39.877712 2024] [php:error] [pid 20808:tid 1828] [client ::1:62465] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:09:08.619918 2024] [php:error] [pid 20808:tid 1848] [client ::1:62470] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/wali-kelas/unduh-legger
+[Tue Jun 25 21:09:21.472992 2024] [php:error] [pid 20808:tid 1848] [client ::1:62475] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:09:21.509154 2024] [php:error] [pid 20808:tid 1888] [client ::1:62480] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:09:21.554662 2024] [php:error] [pid 20808:tid 1920] [client ::1:62482] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:09:24.363762 2024] [php:error] [pid 20808:tid 1888] [client ::1:62488] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:09:24.368777 2024] [php:error] [pid 20808:tid 1920] [client ::1:62486] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:09:26.097418 2024] [php:error] [pid 20808:tid 1912] [client ::1:62481] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:09:32.283201 2024] [php:error] [pid 20808:tid 1860] [client ::1:62494] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:09:32.811422 2024] [php:error] [pid 20808:tid 1828] [client ::1:62493] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:09:32.847504 2024] [php:error] [pid 20808:tid 1860] [client ::1:62503] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:09:39.285195 2024] [php:error] [pid 20808:tid 1912] [client ::1:62495] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:09:43.113364 2024] [php:error] [pid 20808:tid 1860] [client ::1:62507] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:09:46.998231 2024] [php:error] [pid 20808:tid 1912] [client ::1:62510] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:09:51.273899 2024] [php:error] [pid 20808:tid 1920] [client ::1:62519] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:10:57.018768 2024] [php:error] [pid 20808:tid 1828] [client ::1:62528] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:10:57.045970 2024] [php:error] [pid 20808:tid 1860] [client ::1:62531] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:11:00.286400 2024] [php:error] [pid 20808:tid 1860] [client ::1:62539] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:11:00.300405 2024] [php:error] [pid 20808:tid 1912] [client ::1:62537] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:11:50.785331 2024] [php:error] [pid 20808:tid 1912] [client ::1:62564] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/wali-kelas/cetak-rapor
+[Tue Jun 25 21:11:54.013219 2024] [php:error] [pid 20808:tid 1912] [client ::1:62566] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/wali-kelas/unduh-legger
+[Tue Jun 25 21:11:58.667584 2024] [php:error] [pid 20808:tid 1912] [client ::1:62571] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/wali-kelas/cetak-rapor
+[Tue Jun 25 21:12:05.245306 2024] [php:error] [pid 20808:tid 1912] [client ::1:62573] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:12:05.319754 2024] [php:error] [pid 20808:tid 1860] [client ::1:62575] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:13:21.855254 2024] [php:error] [pid 20808:tid 1912] [client ::1:62597] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:13:35.792202 2024] [php:error] [pid 20808:tid 1828] [client ::1:62604] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:14:16.806436 2024] [mpm_winnt:notice] [pid 11496:tid 364] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 25 21:14:18.830781 2024] [mpm_winnt:notice] [pid 20808:tid 368] AH00364: Child: All worker threads have exited.
+[Tue Jun 25 21:14:18.956598 2024] [mpm_winnt:notice] [pid 11496:tid 364] AH00430: Parent: Child process 20808 exited successfully.
+[Tue Jun 25 21:14:53.339032 2024] [mpm_winnt:notice] [pid 5724:tid 356] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Jun 25 21:14:53.339032 2024] [mpm_winnt:notice] [pid 5724:tid 356] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Jun 25 21:14:53.339032 2024] [core:notice] [pid 5724:tid 356] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Jun 25 21:14:53.354682 2024] [mpm_winnt:notice] [pid 5724:tid 356] AH00418: Parent: Created child process 9528
+[Tue Jun 25 21:14:53.876141 2024] [mpm_winnt:notice] [pid 9528:tid 368] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 25 21:15:27.855372 2024] [php:error] [pid 9528:tid 1980] [client ::1:49845] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:15:35.093741 2024] [php:error] [pid 9528:tid 1936] [client ::1:49895] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:26:26.031645 2024] [php:error] [pid 9528:tid 1932] [client ::1:50226] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:26:26.066833 2024] [php:error] [pid 9528:tid 1936] [client ::1:50228] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:26:29.481445 2024] [php:error] [pid 9528:tid 1936] [client ::1:50231] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:26:29.537769 2024] [php:error] [pid 9528:tid 1932] [client ::1:50233] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:26:32.953100 2024] [php:error] [pid 9528:tid 1932] [client ::1:50236] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:26:32.976536 2024] [php:error] [pid 9528:tid 1936] [client ::1:50238] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:26:38.863009 2024] [php:error] [pid 9528:tid 1932] [client ::1:50243] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:26:38.863991 2024] [php:error] [pid 9528:tid 1936] [client ::1:50241] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Pembelajaran.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:26:49.885876 2024] [php:error] [pid 9528:tid 1980] [client ::1:50251] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:26:58.047253 2024] [php:error] [pid 9528:tid 1928] [client ::1:50254] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:27:00.562664 2024] [php:error] [pid 9528:tid 1936] [client ::1:50255] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:27:02.441784 2024] [php:error] [pid 9528:tid 1928] [client ::1:50258] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:27:04.867056 2024] [php:error] [pid 9528:tid 1936] [client ::1:50261] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:27:08.512360 2024] [php:error] [pid 9528:tid 1928] [client ::1:50264] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:27:13.882388 2024] [php:error] [pid 9528:tid 1936] [client ::1:50267] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:29:26.786294 2024] [php:error] [pid 9528:tid 1980] [client ::1:50284] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:29:32.136509 2024] [php:error] [pid 9528:tid 1936] [client ::1:50281] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:29:44.311512 2024] [mpm_winnt:notice] [pid 5724:tid 356] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 25 21:30:14.321653 2024] [mpm_winnt:notice] [pid 5724:tid 356] AH00431: Parent: Forcing termination of child process 9528
+[Tue Jun 25 21:32:37.636933 2024] [mpm_winnt:notice] [pid 22008:tid 376] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Jun 25 21:32:37.636933 2024] [mpm_winnt:notice] [pid 22008:tid 376] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Jun 25 21:32:37.636933 2024] [core:notice] [pid 22008:tid 376] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Jun 25 21:32:37.639969 2024] [mpm_winnt:notice] [pid 22008:tid 376] AH00418: Parent: Created child process 19272
+[Tue Jun 25 21:32:37.899577 2024] [mpm_winnt:notice] [pid 19272:tid 380] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 25 21:33:46.017173 2024] [php:error] [pid 19272:tid 1972] [client ::1:50354] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:33:54.534021 2024] [php:error] [pid 19272:tid 1972] [client ::1:50378] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:33:56.951981 2024] [php:error] [pid 19272:tid 1972] [client ::1:50381] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:34:00.154739 2024] [php:error] [pid 19272:tid 1972] [client ::1:50384] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Tue Jun 25 21:34:11.115172 2024] [php:error] [pid 19272:tid 1940] [client 127.0.0.1:50397] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: http://localhost:8154/
+[Tue Jun 25 21:34:59.168073 2024] [php:error] [pid 19272:tid 1984] [client ::1:50404] PHP Fatal error:  Trait "Staudenmeir\\EloquentHasManyDeep\\HasRelationships" not found in C:\\eRaporSMK\\dataweb\\app\\Models\\Anggota_rombel.php on line 9, referer: https://rapor.smkm2banjarsari.sch.id/
+[Wed Jun 26 11:48:33.923084 2024] [mpm_winnt:notice] [pid 22008:tid 376] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 26 11:48:35.941148 2024] [mpm_winnt:notice] [pid 19272:tid 380] AH00364: Child: All worker threads have exited.
+[Wed Jun 26 11:48:35.987950 2024] [mpm_winnt:notice] [pid 22008:tid 376] AH00430: Parent: Child process 19272 exited successfully.
+[Wed Jun 26 11:49:14.217364 2024] [mpm_winnt:notice] [pid 7420:tid 352] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Jun 26 11:49:14.230877 2024] [mpm_winnt:notice] [pid 7420:tid 352] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Jun 26 11:49:14.230877 2024] [core:notice] [pid 7420:tid 352] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Jun 26 11:49:14.230877 2024] [mpm_winnt:notice] [pid 7420:tid 352] AH00418: Parent: Created child process 9096
+[Wed Jun 26 11:49:14.904518 2024] [mpm_winnt:notice] [pid 9096:tid 368] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 26 15:30:54.275296 2024] [mpm_winnt:notice] [pid 7420:tid 352] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 26 15:30:56.281299 2024] [mpm_winnt:notice] [pid 9096:tid 368] AH00364: Child: All worker threads have exited.
+[Wed Jun 26 15:30:56.312743 2024] [mpm_winnt:notice] [pid 7420:tid 352] AH00430: Parent: Child process 9096 exited successfully.
+[Wed Jun 26 15:31:34.371520 2024] [mpm_winnt:notice] [pid 7360:tid 364] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Jun 26 15:31:34.372146 2024] [mpm_winnt:notice] [pid 7360:tid 364] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Jun 26 15:31:34.372146 2024] [core:notice] [pid 7360:tid 364] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Jun 26 15:31:34.374798 2024] [mpm_winnt:notice] [pid 7360:tid 364] AH00418: Parent: Created child process 10928
+[Wed Jun 26 15:31:35.068626 2024] [mpm_winnt:notice] [pid 10928:tid 376] AH00354: Child: Starting 64 worker threads.
+[Wed Jul 03 20:46:43.244005 2024] [mpm_winnt:notice] [pid 7360:tid 364] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jul 03 20:46:45.306636 2024] [mpm_winnt:notice] [pid 10928:tid 376] AH00364: Child: All worker threads have exited.
+[Wed Jul 03 20:46:45.509760 2024] [mpm_winnt:notice] [pid 7360:tid 364] AH00430: Parent: Child process 10928 exited successfully.
+[Wed Jul 03 20:47:41.838648 2024] [mpm_winnt:notice] [pid 8368:tid 376] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Jul 03 20:47:41.838648 2024] [mpm_winnt:notice] [pid 8368:tid 376] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Jul 03 20:47:41.838648 2024] [core:notice] [pid 8368:tid 376] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Jul 03 20:47:41.854270 2024] [mpm_winnt:notice] [pid 8368:tid 376] AH00418: Parent: Created child process 8552
+[Wed Jul 03 20:47:44.717549 2024] [mpm_winnt:notice] [pid 8552:tid 372] AH00354: Child: Starting 64 worker threads.
+[Thu Jul 04 08:33:56.676751 2024] [core:warn] [pid 7484:tid 352] AH00098: pid file C:/eRaporSMK/webserver/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Jul 04 08:33:56.927654 2024] [mpm_winnt:notice] [pid 7484:tid 352] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Jul 04 08:33:56.927654 2024] [mpm_winnt:notice] [pid 7484:tid 352] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Jul 04 08:33:56.927654 2024] [core:notice] [pid 7484:tid 352] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Jul 04 08:33:56.927654 2024] [mpm_winnt:notice] [pid 7484:tid 352] AH00418: Parent: Created child process 11676
+[Thu Jul 04 08:33:57.665012 2024] [mpm_winnt:notice] [pid 11676:tid 368] AH00354: Child: Starting 64 worker threads.
+[Wed Jul 10 13:19:56.521574 2024] [mpm_winnt:notice] [pid 7484:tid 352] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jul 10 13:19:58.542229 2024] [mpm_winnt:notice] [pid 11676:tid 368] AH00364: Child: All worker threads have exited.
+[Wed Jul 10 13:19:58.604668 2024] [mpm_winnt:notice] [pid 7484:tid 352] AH00430: Parent: Child process 11676 exited successfully.
+[Wed Jul 10 13:20:34.717471 2024] [mpm_winnt:notice] [pid 5464:tid 372] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Jul 10 13:20:34.717471 2024] [mpm_winnt:notice] [pid 5464:tid 372] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Jul 10 13:20:34.717471 2024] [core:notice] [pid 5464:tid 372] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Jul 10 13:20:34.717471 2024] [mpm_winnt:notice] [pid 5464:tid 372] AH00418: Parent: Created child process 7508
+[Wed Jul 10 13:20:35.156107 2024] [mpm_winnt:notice] [pid 7508:tid 368] AH00354: Child: Starting 64 worker threads.
+[Wed Jul 10 13:21:12.532739 2024] [mpm_winnt:notice] [pid 5464:tid 372] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jul 10 13:21:14.552047 2024] [mpm_winnt:notice] [pid 7508:tid 368] AH00364: Child: All worker threads have exited.
+[Wed Jul 10 13:21:14.583134 2024] [mpm_winnt:notice] [pid 5464:tid 372] AH00430: Parent: Child process 7508 exited successfully.
+[Wed Jul 10 13:21:46.164074 2024] [mpm_winnt:notice] [pid 5668:tid 352] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Jul 10 13:21:46.164074 2024] [mpm_winnt:notice] [pid 5668:tid 352] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Jul 10 13:21:46.164074 2024] [core:notice] [pid 5668:tid 352] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Jul 10 13:21:46.164074 2024] [mpm_winnt:notice] [pid 5668:tid 352] AH00418: Parent: Created child process 5448
+[Wed Jul 10 13:21:46.996217 2024] [mpm_winnt:notice] [pid 5448:tid 432] AH00354: Child: Starting 64 worker threads.
+[Tue Jul 16 07:35:01.733547 2024] [mpm_winnt:notice] [pid 5668:tid 352] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jul 16 07:35:03.750880 2024] [mpm_winnt:notice] [pid 5448:tid 432] AH00364: Child: All worker threads have exited.
+[Tue Jul 16 07:35:03.797515 2024] [mpm_winnt:notice] [pid 5668:tid 352] AH00430: Parent: Child process 5448 exited successfully.
+[Tue Jul 16 07:35:39.893916 2024] [mpm_winnt:notice] [pid 6276:tid 380] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Jul 16 07:35:39.893916 2024] [mpm_winnt:notice] [pid 6276:tid 380] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Jul 16 07:35:39.893916 2024] [core:notice] [pid 6276:tid 380] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Jul 16 07:35:39.893916 2024] [mpm_winnt:notice] [pid 6276:tid 380] AH00418: Parent: Created child process 10228
+[Tue Jul 16 07:35:40.395940 2024] [mpm_winnt:notice] [pid 10228:tid 384] AH00354: Child: Starting 64 worker threads.
+[Tue Jul 30 07:15:32.004665 2024] [php:error] [pid 10228:tid 1884] [client ::1:56001] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in C:\\eRaporSMK\\dataweb\\vendor\\mpdf\\mpdf\\src\\Http\\CurlHttpClient.php on line 85
+[Tue Aug 13 16:09:15.157321 2024] [mpm_winnt:notice] [pid 6276:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Aug 13 16:09:17.195214 2024] [mpm_winnt:notice] [pid 10228:tid 384] AH00364: Child: All worker threads have exited.
+[Tue Aug 13 16:09:17.836095 2024] [mpm_winnt:notice] [pid 6276:tid 380] AH00430: Parent: Child process 10228 exited successfully.
+[Wed Aug 14 07:10:39.600729 2024] [mpm_winnt:notice] [pid 6376:tid 352] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Aug 14 07:10:39.603012 2024] [mpm_winnt:notice] [pid 6376:tid 352] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Aug 14 07:10:39.603012 2024] [core:notice] [pid 6376:tid 352] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Aug 14 07:10:39.607254 2024] [mpm_winnt:notice] [pid 6376:tid 352] AH00418: Parent: Created child process 10776
+[Wed Aug 14 07:10:40.925113 2024] [mpm_winnt:notice] [pid 10776:tid 384] AH00354: Child: Starting 64 worker threads.
+[Wed Aug 14 12:55:09.242451 2024] [mpm_winnt:notice] [pid 6376:tid 352] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Aug 14 12:55:11.260614 2024] [mpm_winnt:notice] [pid 10776:tid 384] AH00364: Child: All worker threads have exited.
+[Wed Aug 14 12:55:11.291974 2024] [mpm_winnt:notice] [pid 6376:tid 352] AH00430: Parent: Child process 10776 exited successfully.
+[Wed Aug 14 12:55:48.372222 2024] [mpm_winnt:notice] [pid 5996:tid 356] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Aug 14 12:55:48.372222 2024] [mpm_winnt:notice] [pid 5996:tid 356] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Aug 14 12:55:48.372222 2024] [core:notice] [pid 5996:tid 356] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Aug 14 12:55:48.372222 2024] [mpm_winnt:notice] [pid 5996:tid 356] AH00418: Parent: Created child process 8748
+[Wed Aug 14 12:55:48.999802 2024] [mpm_winnt:notice] [pid 8748:tid 428] AH00354: Child: Starting 64 worker threads.
+[Wed Aug 14 12:56:27.295924 2024] [mpm_winnt:notice] [pid 5996:tid 356] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Aug 14 12:56:29.316227 2024] [mpm_winnt:notice] [pid 8748:tid 428] AH00364: Child: All worker threads have exited.
+[Wed Aug 14 12:56:29.347477 2024] [mpm_winnt:notice] [pid 5996:tid 356] AH00430: Parent: Child process 8748 exited successfully.
+[Wed Aug 14 12:57:07.500979 2024] [mpm_winnt:notice] [pid 6084:tid 352] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Aug 14 12:57:07.500979 2024] [mpm_winnt:notice] [pid 6084:tid 352] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Aug 14 12:57:07.500979 2024] [core:notice] [pid 6084:tid 352] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Aug 14 12:57:07.500979 2024] [mpm_winnt:notice] [pid 6084:tid 352] AH00418: Parent: Created child process 8848
+[Wed Aug 14 12:57:08.771450 2024] [mpm_winnt:notice] [pid 8848:tid 384] AH00354: Child: Starting 64 worker threads.
+[Wed Aug 28 14:38:12.673171 2024] [mpm_winnt:notice] [pid 6084:tid 352] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Aug 28 14:38:14.705877 2024] [mpm_winnt:notice] [pid 8848:tid 384] AH00364: Child: All worker threads have exited.
+[Wed Aug 28 14:38:14.752929 2024] [mpm_winnt:notice] [pid 6084:tid 352] AH00430: Parent: Child process 8848 exited successfully.
+[Wed Aug 28 14:38:52.957044 2024] [mpm_winnt:notice] [pid 6020:tid 356] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Aug 28 14:38:52.957044 2024] [mpm_winnt:notice] [pid 6020:tid 356] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Aug 28 14:38:52.957044 2024] [core:notice] [pid 6020:tid 356] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Aug 28 14:38:52.957044 2024] [mpm_winnt:notice] [pid 6020:tid 356] AH00418: Parent: Created child process 10344
+[Wed Aug 28 14:38:53.411864 2024] [mpm_winnt:notice] [pid 10344:tid 368] AH00354: Child: Starting 64 worker threads.
+[Wed Sep 11 08:56:29.574290 2024] [mpm_winnt:notice] [pid 6020:tid 356] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Sep 11 08:56:31.607853 2024] [mpm_winnt:notice] [pid 10344:tid 368] AH00364: Child: All worker threads have exited.
+[Wed Sep 11 08:56:31.685804 2024] [mpm_winnt:notice] [pid 6020:tid 356] AH00430: Parent: Child process 10344 exited successfully.
+[Wed Sep 11 08:57:11.883525 2024] [mpm_winnt:notice] [pid 5892:tid 356] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Sep 11 08:57:11.883525 2024] [mpm_winnt:notice] [pid 5892:tid 356] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Sep 11 08:57:11.883525 2024] [core:notice] [pid 5892:tid 356] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Sep 11 08:57:11.883525 2024] [mpm_winnt:notice] [pid 5892:tid 356] AH00418: Parent: Created child process 7576
+[Wed Sep 11 08:57:12.291516 2024] [mpm_winnt:notice] [pid 7576:tid 432] AH00354: Child: Starting 64 worker threads.
+[Wed Sep 11 08:57:48.059421 2024] [mpm_winnt:notice] [pid 5892:tid 356] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Sep 11 08:57:50.078807 2024] [mpm_winnt:notice] [pid 7576:tid 432] AH00364: Child: All worker threads have exited.
+[Wed Sep 11 08:57:50.110092 2024] [mpm_winnt:notice] [pid 5892:tid 356] AH00430: Parent: Child process 7576 exited successfully.
+[Wed Sep 11 08:58:26.194671 2024] [mpm_winnt:notice] [pid 5876:tid 360] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Sep 11 08:58:26.194671 2024] [mpm_winnt:notice] [pid 5876:tid 360] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Sep 11 08:58:26.194671 2024] [core:notice] [pid 5876:tid 360] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Sep 11 08:58:26.194671 2024] [mpm_winnt:notice] [pid 5876:tid 360] AH00418: Parent: Created child process 8840
+[Wed Sep 11 08:58:26.977507 2024] [mpm_winnt:notice] [pid 8840:tid 368] AH00354: Child: Starting 64 worker threads.
+[Mon Oct 07 07:08:18.710299 2024] [mpm_winnt:notice] [pid 5876:tid 360] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Oct 07 07:08:20.745318 2024] [mpm_winnt:notice] [pid 8840:tid 368] AH00364: Child: All worker threads have exited.
+[Mon Oct 07 07:08:20.838862 2024] [mpm_winnt:notice] [pid 5876:tid 360] AH00430: Parent: Child process 8840 exited successfully.
+[Mon Oct 07 07:09:02.825564 2024] [mpm_winnt:notice] [pid 8908:tid 404] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Mon Oct 07 07:09:02.825564 2024] [mpm_winnt:notice] [pid 8908:tid 404] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon Oct 07 07:09:02.825564 2024] [core:notice] [pid 8908:tid 404] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon Oct 07 07:09:02.825564 2024] [mpm_winnt:notice] [pid 8908:tid 404] AH00418: Parent: Created child process 13292
+[Mon Oct 07 07:09:03.732939 2024] [mpm_winnt:notice] [pid 13292:tid 384] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 09 15:38:29.510144 2024] [mpm_winnt:notice] [pid 8908:tid 404] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Oct 09 15:38:31.528986 2024] [mpm_winnt:notice] [pid 13292:tid 384] AH00364: Child: All worker threads have exited.
+[Wed Oct 09 15:38:31.591582 2024] [mpm_winnt:notice] [pid 8908:tid 404] AH00430: Parent: Child process 13292 exited successfully.
+[Wed Oct 09 15:39:08.935204 2024] [mpm_winnt:notice] [pid 6092:tid 160] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Oct 09 15:39:08.935204 2024] [mpm_winnt:notice] [pid 6092:tid 160] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Oct 09 15:39:08.935204 2024] [core:notice] [pid 6092:tid 160] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Oct 09 15:39:08.935204 2024] [mpm_winnt:notice] [pid 6092:tid 160] AH00418: Parent: Created child process 8520
+[Wed Oct 09 15:39:09.234334 2024] [mpm_winnt:notice] [pid 8520:tid 368] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 09 15:40:01.348982 2024] [mpm_winnt:notice] [pid 6092:tid 160] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Oct 09 15:40:03.383583 2024] [mpm_winnt:notice] [pid 8520:tid 368] AH00364: Child: All worker threads have exited.
+[Wed Oct 09 15:40:03.414836 2024] [mpm_winnt:notice] [pid 6092:tid 160] AH00430: Parent: Child process 8520 exited successfully.
+[Wed Oct 09 19:29:16.927793 2024] [mpm_winnt:notice] [pid 7348:tid 356] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Oct 09 19:29:16.927793 2024] [mpm_winnt:notice] [pid 7348:tid 356] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Oct 09 19:29:16.927793 2024] [core:notice] [pid 7348:tid 356] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Oct 09 19:29:16.927793 2024] [mpm_winnt:notice] [pid 7348:tid 356] AH00418: Parent: Created child process 10952
+[Wed Oct 09 19:29:17.474837 2024] [mpm_winnt:notice] [pid 10952:tid 368] AH00354: Child: Starting 64 worker threads.
+[Fri Nov 01 11:31:51.355014 2024] [mpm_winnt:notice] [pid 7348:tid 356] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Fri Nov 01 11:31:53.392593 2024] [mpm_winnt:notice] [pid 10952:tid 368] AH00364: Child: All worker threads have exited.
+[Fri Nov 01 11:31:53.441613 2024] [mpm_winnt:notice] [pid 7348:tid 356] AH00430: Parent: Child process 10952 exited successfully.
+[Thu Nov 21 09:39:59.387501 2024] [mpm_winnt:notice] [pid 5464:tid 324] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Nov 21 09:39:59.387501 2024] [mpm_winnt:notice] [pid 5464:tid 324] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Nov 21 09:39:59.387501 2024] [core:notice] [pid 5464:tid 324] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Nov 21 09:39:59.387501 2024] [mpm_winnt:notice] [pid 5464:tid 324] AH00418: Parent: Created child process 8376
+[Thu Nov 21 09:39:59.763837 2024] [mpm_winnt:notice] [pid 8376:tid 392] AH00354: Child: Starting 64 worker threads.
+[Thu Nov 21 09:40:53.180595 2024] [mpm_winnt:notice] [pid 5464:tid 324] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Nov 21 09:40:55.214522 2024] [mpm_winnt:notice] [pid 8376:tid 392] AH00364: Child: All worker threads have exited.
+[Thu Nov 21 09:40:55.245698 2024] [mpm_winnt:notice] [pid 5464:tid 324] AH00430: Parent: Child process 8376 exited successfully.
+[Thu Nov 21 09:41:27.393395 2024] [mpm_winnt:notice] [pid 5636:tid 324] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Nov 21 09:41:27.393395 2024] [mpm_winnt:notice] [pid 5636:tid 324] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Nov 21 09:41:27.393395 2024] [core:notice] [pid 5636:tid 324] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Nov 21 09:41:27.393395 2024] [mpm_winnt:notice] [pid 5636:tid 324] AH00418: Parent: Created child process 6800
+[Thu Nov 21 09:41:27.786061 2024] [mpm_winnt:notice] [pid 6800:tid 412] AH00354: Child: Starting 64 worker threads.
+[Thu Nov 21 09:43:08.208507 2024] [mpm_winnt:notice] [pid 5636:tid 324] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Nov 21 09:43:10.226746 2024] [mpm_winnt:notice] [pid 6800:tid 412] AH00364: Child: All worker threads have exited.
+[Thu Nov 21 09:43:10.266317 2024] [mpm_winnt:notice] [pid 5636:tid 324] AH00430: Parent: Child process 6800 exited successfully.
+[Tue Nov 26 07:16:49.015061 2024] [mpm_winnt:notice] [pid 25068:tid 356] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Nov 26 07:16:49.015061 2024] [mpm_winnt:notice] [pid 25068:tid 356] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Nov 26 07:16:49.015061 2024] [core:notice] [pid 25068:tid 356] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Nov 26 07:16:49.018738 2024] [mpm_winnt:notice] [pid 25068:tid 356] AH00418: Parent: Created child process 24032
+[Tue Nov 26 07:16:49.533831 2024] [mpm_winnt:notice] [pid 24032:tid 372] AH00354: Child: Starting 64 worker threads.
+[Tue Nov 26 07:38:44.544918 2024] [mpm_winnt:notice] [pid 25068:tid 356] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Nov 26 07:38:46.568060 2024] [mpm_winnt:notice] [pid 24032:tid 372] AH00364: Child: All worker threads have exited.
+[Tue Nov 26 07:38:46.627892 2024] [mpm_winnt:notice] [pid 25068:tid 356] AH00430: Parent: Child process 24032 exited successfully.
+[Thu Nov 28 15:51:18.327201 2024] [mpm_winnt:notice] [pid 5396:tid 172] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Nov 28 15:51:18.328203 2024] [mpm_winnt:notice] [pid 5396:tid 172] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Nov 28 15:51:18.328203 2024] [core:notice] [pid 5396:tid 172] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Nov 28 15:51:18.329956 2024] [mpm_winnt:notice] [pid 5396:tid 172] AH00418: Parent: Created child process 24800
+[Thu Nov 28 15:51:18.595601 2024] [mpm_winnt:notice] [pid 24800:tid 384] AH00354: Child: Starting 64 worker threads.
+[Wed Dec 11 12:34:29.420629 2024] [mpm_winnt:notice] [pid 5396:tid 172] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Dec 11 12:34:31.435010 2024] [mpm_winnt:notice] [pid 24800:tid 384] AH00364: Child: All worker threads have exited.
+[Wed Dec 11 12:34:31.559856 2024] [mpm_winnt:notice] [pid 5396:tid 172] AH00430: Parent: Child process 24800 exited successfully.
+[Wed Dec 11 12:35:13.715333 2024] [mpm_winnt:notice] [pid 5552:tid 360] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Dec 11 12:35:13.715333 2024] [mpm_winnt:notice] [pid 5552:tid 360] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Dec 11 12:35:13.715333 2024] [core:notice] [pid 5552:tid 360] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Dec 11 12:35:13.715333 2024] [mpm_winnt:notice] [pid 5552:tid 360] AH00418: Parent: Created child process 8516
+[Wed Dec 11 12:35:14.139882 2024] [mpm_winnt:notice] [pid 8516:tid 412] AH00354: Child: Starting 64 worker threads.
+[Thu Dec 19 09:03:15.506976 2024] [php:error] [pid 8516:tid 1844] [client ::1:61354] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Matching\\SchemeValidator.php on line 8, referer: https://rapor.smkm2banjarsari.sch.id/wali-kelas/cetak-rapor
+[Thu Dec 19 09:03:17.798560 2024] [php:error] [pid 8516:tid 1820] [client ::1:61355] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\View\\ViewFinderInterface.php on line 72, referer: https://rapor.smkm2banjarsari.sch.id/wali-kelas/cetak-rapor
+[Thu Dec 19 09:03:18.799051 2024] [php:error] [pid 8516:tid 1820] [client ::1:61355] PHP Fatal error:  Uncaught Error: Class "Illuminate\\View\\FileViewFinder" not found in C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\View\\ViewServiceProvider.php:84\nStack trace:\n#0 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Container.php(885): Illuminate\\View\\ViewServiceProvider->Illuminate\\View\\{closure}()\n#1 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Container.php(770): Illuminate\\Container\\Container->build()\n#2 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Application.php(858): Illuminate\\Container\\Container->resolve()\n#3 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Container.php(706): Illuminate\\Foundation\\Application->resolve()\n#4 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Application.php(843): Illuminate\\Container\\Container->make()\n#5 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Container.php(1431): Illuminate\\Foundation\\Application->make()\n#6 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\View\\ViewServiceProvider.php(44): Illuminate\\Container\\Container->offsetGet()\n#7 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Container.php(885): Illuminate\\View\\ViewServiceProvider->Illuminate\\View\\{closure}()\n#8 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Container.php(770): Illuminate\\Container\\Container->build()\n#9 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Application.php(858): Illuminate\\Container\\Container->resolve()\n#10 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Container.php(706): Illuminate\\Foundation\\Application->resolve()\n#11 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Application.php(843): Illuminate\\Container\\Container->make()\n#12 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Container.php(1431): Illuminate\\Foundation\\Application->make()\n#13 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\RoutingServiceProvider.php(174): Illuminate\\Container\\Container->offsetGet()\n#14 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Container.php(885): Illuminate\\Routing\\RoutingServiceProvider->Illuminate\\Routing\\{closure}()\n#15 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Container.php(770): Illuminate\\Container\\Container->build()\n#16 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Application.php(858): Illuminate\\Container\\Container->resolve()\n#17 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Container.php(706): Illuminate\\Foundation\\Application->resolve()\n#18 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Application.php(843): Illuminate\\Container\\Container->make()\n#19 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\helpers.php(120): Illuminate\\Foundation\\Application->make()\n#20 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\helpers.php(805): app()\n#21 C:\\eRaporSMK\\dataweb\\app\\Exceptions\\Handler.php(77): response()\n#22 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\Handler.php(439): App\\Exceptions\\Handler->App\\Exceptions\\{closure}()\n#23 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Exceptions\\Handler.php(369): Illuminate\\Foundation\\Exceptions\\Handler->renderViaCallbacks()\n#24 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Bootstrap\\HandleExceptions.php(233): Illuminate\\Foundation\\Exceptions\\Handler->render()\n#25 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Bootstrap\\HandleExceptions.php(210): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->renderHttpResponse()\n#26 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Bootstrap\\HandleExceptions.php(246): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleException()\n#27 C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Bootstrap\\HandleExceptions.php(270): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleShutdown()\n#28 [internal function]: Illuminate\\Foundation\\Bootstrap\\HandleExceptions->Illuminate\\Foundation\\Bootstrap\\{closure}()\n#29 {main}\n  thrown in C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\View\\ViewServiceProvider.php on line 84, referer: https://rapor.smkm2banjarsari.sch.id/wali-kelas/cetak-rapor
+[Thu Dec 19 09:03:31.554732 2024] [php:error] [pid 8516:tid 1900] [client ::1:61356] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in C:\\eRaporSMK\\dataweb\\vendor\\mpdf\\mpdf\\src\\HTMLParserMode.php on line 47, referer: https://rapor.smkm2banjarsari.sch.id/wali-kelas/cetak-rapor
+[Thu Dec 19 11:00:03.409635 2024] [php:error] [pid 8516:tid 1828] [client ::1:64438] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php on line 96, referer: https://rapor.smkm2banjarsari.sch.id/wali-kelas/cetak-rapor
+[Thu Dec 19 11:00:09.105453 2024] [php:error] [pid 8516:tid 1888] [client ::1:64439] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\Database\\Grammar.php on line 9
+[Sat Jan 18 11:00:56.854640 2025] [mpm_winnt:notice] [pid 5552:tid 360] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sat Jan 18 11:00:58.873509 2025] [mpm_winnt:notice] [pid 8516:tid 412] AH00364: Child: All worker threads have exited.
+[Sat Jan 18 11:00:59.014033 2025] [mpm_winnt:notice] [pid 5552:tid 360] AH00430: Parent: Child process 8516 exited successfully.
+[Sat Jan 18 11:01:37.859365 2025] [mpm_winnt:notice] [pid 5496:tid 216] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Sat Jan 18 11:01:37.859365 2025] [mpm_winnt:notice] [pid 5496:tid 216] AH00456: Server built: Jan 15 2023 10:24:46
+[Sat Jan 18 11:01:37.859365 2025] [core:notice] [pid 5496:tid 216] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Sat Jan 18 11:01:37.875004 2025] [mpm_winnt:notice] [pid 5496:tid 216] AH00418: Parent: Created child process 8164
+[Sat Jan 18 11:01:38.298870 2025] [mpm_winnt:notice] [pid 8164:tid 396] AH00354: Child: Starting 64 worker threads.
+[Sat Jan 18 11:02:21.330915 2025] [mpm_winnt:notice] [pid 5496:tid 216] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sat Jan 18 11:02:23.350947 2025] [mpm_winnt:notice] [pid 8164:tid 396] AH00364: Child: All worker threads have exited.
+[Sat Jan 18 11:02:23.382188 2025] [mpm_winnt:notice] [pid 5496:tid 216] AH00430: Parent: Child process 8164 exited successfully.
+[Sat Jan 18 11:02:56.894513 2025] [mpm_winnt:notice] [pid 5604:tid 356] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Sat Jan 18 11:02:56.894513 2025] [mpm_winnt:notice] [pid 5604:tid 356] AH00456: Server built: Jan 15 2023 10:24:46
+[Sat Jan 18 11:02:56.894513 2025] [core:notice] [pid 5604:tid 356] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Sat Jan 18 11:02:56.894513 2025] [mpm_winnt:notice] [pid 5604:tid 356] AH00418: Parent: Created child process 5312
+[Sat Jan 18 11:02:57.302830 2025] [mpm_winnt:notice] [pid 5312:tid 372] AH00354: Child: Starting 64 worker threads.
+[Thu Jan 23 09:16:22.953005 2025] [mpm_winnt:notice] [pid 5604:tid 356] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Jan 23 09:16:24.975688 2025] [mpm_winnt:notice] [pid 5312:tid 372] AH00364: Child: All worker threads have exited.
+[Thu Jan 23 09:16:25.022480 2025] [mpm_winnt:notice] [pid 5604:tid 356] AH00430: Parent: Child process 5312 exited successfully.
+[Thu Jan 23 09:16:54.732713 2025] [mpm_winnt:notice] [pid 5816:tid 360] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Jan 23 09:16:54.732713 2025] [mpm_winnt:notice] [pid 5816:tid 360] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Jan 23 09:16:54.732713 2025] [core:notice] [pid 5816:tid 360] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Jan 23 09:16:54.732713 2025] [mpm_winnt:notice] [pid 5816:tid 360] AH00418: Parent: Created child process 8816
+[Thu Jan 23 09:16:55.596428 2025] [mpm_winnt:notice] [pid 8816:tid 380] AH00354: Child: Starting 64 worker threads.
+[Fri Jan 24 09:52:11.500866 2025] [mpm_winnt:notice] [pid 5816:tid 360] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Fri Jan 24 09:52:13.523642 2025] [mpm_winnt:notice] [pid 8816:tid 380] AH00364: Child: All worker threads have exited.
+[Fri Jan 24 09:52:13.664138 2025] [mpm_winnt:notice] [pid 5816:tid 360] AH00430: Parent: Child process 8816 exited successfully.
+[Fri Jan 24 09:52:44.567328 2025] [mpm_winnt:notice] [pid 5800:tid 356] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Fri Jan 24 09:52:44.567328 2025] [mpm_winnt:notice] [pid 5800:tid 356] AH00456: Server built: Jan 15 2023 10:24:46
+[Fri Jan 24 09:52:44.567328 2025] [core:notice] [pid 5800:tid 356] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Fri Jan 24 09:52:44.567328 2025] [mpm_winnt:notice] [pid 5800:tid 356] AH00418: Parent: Created child process 8368
+[Fri Jan 24 09:52:45.132709 2025] [mpm_winnt:notice] [pid 8368:tid 408] AH00354: Child: Starting 64 worker threads.
+[Fri Jan 24 11:16:33.673654 2025] [mpm_winnt:notice] [pid 5800:tid 356] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Fri Jan 24 11:16:35.707442 2025] [mpm_winnt:notice] [pid 8368:tid 408] AH00364: Child: All worker threads have exited.
+[Fri Jan 24 11:16:35.816943 2025] [mpm_winnt:notice] [pid 5800:tid 356] AH00430: Parent: Child process 8368 exited successfully.
+[Fri Jan 24 11:17:18.681643 2025] [mpm_winnt:notice] [pid 3704:tid 324] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Fri Jan 24 11:17:18.681643 2025] [mpm_winnt:notice] [pid 3704:tid 324] AH00456: Server built: Jan 15 2023 10:24:46
+[Fri Jan 24 11:17:18.681643 2025] [core:notice] [pid 3704:tid 324] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Fri Jan 24 11:17:18.681643 2025] [mpm_winnt:notice] [pid 3704:tid 324] AH00418: Parent: Created child process 7244
+[Fri Jan 24 11:17:18.997545 2025] [mpm_winnt:notice] [pid 7244:tid 408] AH00354: Child: Starting 64 worker threads.
+[Fri Jan 24 11:21:07.631175 2025] [mpm_winnt:notice] [pid 3704:tid 324] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Fri Jan 24 11:21:09.653510 2025] [mpm_winnt:notice] [pid 7244:tid 408] AH00364: Child: All worker threads have exited.
+[Fri Jan 24 11:21:09.697742 2025] [mpm_winnt:notice] [pid 3704:tid 324] AH00430: Parent: Child process 7244 exited successfully.
+[Fri Jan 24 12:48:06.602898 2025] [mpm_winnt:notice] [pid 5108:tid 332] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Fri Jan 24 12:48:06.602898 2025] [mpm_winnt:notice] [pid 5108:tid 332] AH00456: Server built: Jan 15 2023 10:24:46
+[Fri Jan 24 12:48:06.602898 2025] [core:notice] [pid 5108:tid 332] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Fri Jan 24 12:48:06.602898 2025] [mpm_winnt:notice] [pid 5108:tid 332] AH00418: Parent: Created child process 8704
+[Fri Jan 24 12:48:06.854597 2025] [mpm_winnt:notice] [pid 8704:tid 348] AH00354: Child: Starting 64 worker threads.
+[Thu Feb 13 14:52:21.151043 2025] [mpm_winnt:notice] [pid 5108:tid 332] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Feb 13 14:52:23.174114 2025] [mpm_winnt:notice] [pid 8704:tid 348] AH00364: Child: All worker threads have exited.
+[Thu Feb 13 14:52:23.289339 2025] [mpm_winnt:notice] [pid 5108:tid 332] AH00430: Parent: Child process 8704 exited successfully.
+[Thu Feb 13 14:53:13.874239 2025] [mpm_winnt:notice] [pid 4688:tid 332] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Feb 13 14:53:13.874239 2025] [mpm_winnt:notice] [pid 4688:tid 332] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Feb 13 14:53:13.874239 2025] [core:notice] [pid 4688:tid 332] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Feb 13 14:53:13.890490 2025] [mpm_winnt:notice] [pid 4688:tid 332] AH00418: Parent: Created child process 9892
+[Thu Feb 13 14:53:16.451800 2025] [mpm_winnt:notice] [pid 9892:tid 348] AH00354: Child: Starting 64 worker threads.
+[Thu Feb 13 14:54:04.814277 2025] [mpm_winnt:notice] [pid 4688:tid 332] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Feb 13 14:54:06.831929 2025] [mpm_winnt:notice] [pid 9892:tid 348] AH00364: Child: All worker threads have exited.
+[Thu Feb 13 14:54:06.864098 2025] [mpm_winnt:notice] [pid 4688:tid 332] AH00430: Parent: Child process 9892 exited successfully.
+[Thu Feb 13 14:54:35.517608 2025] [mpm_winnt:notice] [pid 5304:tid 336] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Feb 13 14:54:35.517608 2025] [mpm_winnt:notice] [pid 5304:tid 336] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Feb 13 14:54:35.517608 2025] [core:notice] [pid 5304:tid 336] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Feb 13 14:54:35.517608 2025] [mpm_winnt:notice] [pid 5304:tid 336] AH00418: Parent: Created child process 8608
+[Thu Feb 13 14:54:36.894708 2025] [mpm_winnt:notice] [pid 8608:tid 340] AH00354: Child: Starting 64 worker threads.
+[Fri Mar 14 08:38:02.038445 2025] [mpm_winnt:notice] [pid 5304:tid 336] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Fri Mar 14 08:38:04.061179 2025] [mpm_winnt:notice] [pid 8608:tid 340] AH00364: Child: All worker threads have exited.
+[Fri Mar 14 08:38:04.172546 2025] [mpm_winnt:notice] [pid 5304:tid 336] AH00430: Parent: Child process 8608 exited successfully.
+[Fri Mar 14 08:38:33.300423 2025] [mpm_winnt:notice] [pid 4764:tid 400] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Fri Mar 14 08:38:33.300423 2025] [mpm_winnt:notice] [pid 4764:tid 400] AH00456: Server built: Jan 15 2023 10:24:46
+[Fri Mar 14 08:38:33.300423 2025] [core:notice] [pid 4764:tid 400] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Fri Mar 14 08:38:33.300423 2025] [mpm_winnt:notice] [pid 4764:tid 400] AH00418: Parent: Created child process 8116
+[Fri Mar 14 08:38:33.760640 2025] [mpm_winnt:notice] [pid 8116:tid 444] AH00354: Child: Starting 64 worker threads.
+[Wed Apr 16 10:36:57.074217 2025] [mpm_winnt:notice] [pid 4764:tid 400] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Apr 16 10:36:59.085198 2025] [mpm_winnt:notice] [pid 8116:tid 444] AH00364: Child: All worker threads have exited.
+[Wed Apr 16 10:36:59.180803 2025] [mpm_winnt:notice] [pid 4764:tid 400] AH00430: Parent: Child process 8116 exited successfully.
+[Wed Apr 16 10:37:27.662826 2025] [mpm_winnt:notice] [pid 4856:tid 452] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Apr 16 10:37:27.664830 2025] [mpm_winnt:notice] [pid 4856:tid 452] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Apr 16 10:37:27.664830 2025] [core:notice] [pid 4856:tid 452] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Apr 16 10:37:27.668339 2025] [mpm_winnt:notice] [pid 4856:tid 452] AH00418: Parent: Created child process 8152
+[Wed Apr 16 10:37:28.343295 2025] [mpm_winnt:notice] [pid 8152:tid 444] AH00354: Child: Starting 64 worker threads.
+[Wed Apr 16 10:38:23.595818 2025] [mpm_winnt:notice] [pid 4856:tid 452] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Apr 16 10:38:25.617118 2025] [mpm_winnt:notice] [pid 8152:tid 444] AH00364: Child: All worker threads have exited.
+[Wed Apr 16 10:38:25.654476 2025] [mpm_winnt:notice] [pid 4856:tid 452] AH00430: Parent: Child process 8152 exited successfully.
+[Wed Apr 16 10:38:57.792272 2025] [mpm_winnt:notice] [pid 5096:tid 400] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Apr 16 10:38:57.792272 2025] [mpm_winnt:notice] [pid 5096:tid 400] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Apr 16 10:38:57.792272 2025] [core:notice] [pid 5096:tid 400] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Apr 16 10:38:57.794288 2025] [mpm_winnt:notice] [pid 5096:tid 400] AH00418: Parent: Created child process 8488
+[Wed Apr 16 10:38:59.871681 2025] [mpm_winnt:notice] [pid 8488:tid 444] AH00354: Child: Starting 64 worker threads.
+[Thu May 01 08:03:16.556970 2025] [php:error] [pid 8488:tid 1976] [client ::1:56122] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Compilers\\Concerns\\CompilesLayouts.php on line 134, referer: http://localhost:8154/referensi/rombongan-belajar
+[Thu May 15 09:37:34.360478 2025] [mpm_winnt:notice] [pid 5096:tid 400] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu May 15 09:37:36.391276 2025] [mpm_winnt:notice] [pid 8488:tid 444] AH00364: Child: All worker threads have exited.
+[Thu May 15 09:37:37.262689 2025] [mpm_winnt:notice] [pid 5096:tid 400] AH00430: Parent: Child process 8488 exited successfully.
+[Thu May 15 09:38:28.297920 2025] [mpm_winnt:notice] [pid 4860:tid 428] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu May 15 09:38:28.297920 2025] [mpm_winnt:notice] [pid 4860:tid 428] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu May 15 09:38:28.297920 2025] [core:notice] [pid 4860:tid 428] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu May 15 09:38:28.314017 2025] [mpm_winnt:notice] [pid 4860:tid 428] AH00418: Parent: Created child process 8824
+[Thu May 15 09:38:30.866418 2025] [mpm_winnt:notice] [pid 8824:tid 452] AH00354: Child: Starting 64 worker threads.
+[Thu May 15 09:39:11.757323 2025] [mpm_winnt:notice] [pid 4860:tid 428] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu May 15 09:39:13.785600 2025] [mpm_winnt:notice] [pid 8824:tid 452] AH00364: Child: All worker threads have exited.
+[Thu May 15 09:39:13.817761 2025] [mpm_winnt:notice] [pid 4860:tid 428] AH00430: Parent: Child process 8824 exited successfully.
+[Thu May 15 09:40:05.980012 2025] [mpm_winnt:notice] [pid 5500:tid 476] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu May 15 09:40:05.996118 2025] [mpm_winnt:notice] [pid 5500:tid 476] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu May 15 09:40:05.996118 2025] [core:notice] [pid 5500:tid 476] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu May 15 09:40:06.043691 2025] [mpm_winnt:notice] [pid 5500:tid 476] AH00418: Parent: Created child process 9232
+[Thu May 15 09:40:08.955919 2025] [mpm_winnt:notice] [pid 9232:tid 444] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 03 09:49:50.029520 2025] [mpm_winnt:notice] [pid 5500:tid 476] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 03 09:49:52.052779 2025] [mpm_winnt:notice] [pid 9232:tid 444] AH00364: Child: All worker threads have exited.
+[Tue Jun 03 09:49:52.195937 2025] [mpm_winnt:notice] [pid 5500:tid 476] AH00430: Parent: Child process 9232 exited successfully.
+[Tue Jun 03 09:50:37.447215 2025] [mpm_winnt:notice] [pid 5216:tid 440] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Jun 03 09:50:37.463194 2025] [mpm_winnt:notice] [pid 5216:tid 440] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Jun 03 09:50:37.463194 2025] [core:notice] [pid 5216:tid 440] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Jun 03 09:50:37.463194 2025] [mpm_winnt:notice] [pid 5216:tid 440] AH00418: Parent: Created child process 10108
+[Tue Jun 03 09:50:39.949281 2025] [mpm_winnt:notice] [pid 10108:tid 444] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 03 11:55:40.737219 2025] [mpm_winnt:notice] [pid 5216:tid 440] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 03 11:55:42.758564 2025] [mpm_winnt:notice] [pid 10108:tid 444] AH00364: Child: All worker threads have exited.
+[Tue Jun 03 11:55:42.809476 2025] [mpm_winnt:notice] [pid 5216:tid 440] AH00430: Parent: Child process 10108 exited successfully.
+[Tue Jun 03 11:56:12.314421 2025] [mpm_winnt:notice] [pid 4568:tid 444] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Jun 03 11:56:12.314421 2025] [mpm_winnt:notice] [pid 4568:tid 444] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Jun 03 11:56:12.314421 2025] [core:notice] [pid 4568:tid 444] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Jun 03 11:56:12.316424 2025] [mpm_winnt:notice] [pid 4568:tid 444] AH00418: Parent: Created child process 8452
+[Tue Jun 03 11:56:13.158750 2025] [mpm_winnt:notice] [pid 8452:tid 452] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 17 10:29:54.487843 2025] [mpm_winnt:notice] [pid 4568:tid 444] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 17 10:29:56.516037 2025] [mpm_winnt:notice] [pid 8452:tid 452] AH00364: Child: All worker threads have exited.
+[Tue Jun 17 10:29:56.651100 2025] [mpm_winnt:notice] [pid 4568:tid 444] AH00430: Parent: Child process 8452 exited successfully.
+[Tue Jun 17 10:30:26.018175 2025] [mpm_winnt:notice] [pid 4312:tid 432] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Jun 17 10:30:26.018175 2025] [mpm_winnt:notice] [pid 4312:tid 432] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Jun 17 10:30:26.018175 2025] [core:notice] [pid 4312:tid 432] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Jun 17 10:30:26.018175 2025] [mpm_winnt:notice] [pid 4312:tid 432] AH00418: Parent: Created child process 7912
+[Tue Jun 17 10:30:26.685813 2025] [mpm_winnt:notice] [pid 7912:tid 448] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 17 10:31:18.557399 2025] [mpm_winnt:notice] [pid 4312:tid 432] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 17 10:31:20.585489 2025] [mpm_winnt:notice] [pid 7912:tid 448] AH00364: Child: All worker threads have exited.
+[Tue Jun 17 10:31:20.617189 2025] [mpm_winnt:notice] [pid 4312:tid 432] AH00430: Parent: Child process 7912 exited successfully.
+[Tue Jun 17 10:31:50.682915 2025] [mpm_winnt:notice] [pid 4764:tid 400] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Jun 17 10:31:50.682915 2025] [mpm_winnt:notice] [pid 4764:tid 400] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Jun 17 10:31:50.682915 2025] [core:notice] [pid 4764:tid 400] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Jun 17 10:31:50.688003 2025] [mpm_winnt:notice] [pid 4764:tid 400] AH00418: Parent: Created child process 8608
+[Tue Jun 17 10:31:51.290171 2025] [mpm_winnt:notice] [pid 8608:tid 488] AH00354: Child: Starting 64 worker threads.
+[Thu Jun 26 08:57:01.141817 2025] [php:error] [pid 8608:tid 1896] [client ::1:57500] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in C:\\eRaporSMK\\dataweb\\vendor\\mpdf\\mpdf\\src\\Tag\\Td.php on line 487, referer: https://rapor.smkm2banjarsari.sch.id/wali-kelas/cetak-rapor
+[Wed Jul 09 22:03:44.337045 2025] [mpm_winnt:notice] [pid 4764:tid 400] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jul 09 22:03:46.359544 2025] [mpm_winnt:notice] [pid 8608:tid 488] AH00364: Child: All worker threads have exited.
+[Wed Jul 09 22:03:46.628637 2025] [mpm_winnt:notice] [pid 4764:tid 400] AH00430: Parent: Child process 8608 exited successfully.
+[Wed Jul 09 22:04:33.309303 2025] [mpm_winnt:notice] [pid 4992:tid 460] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Jul 09 22:04:33.325338 2025] [mpm_winnt:notice] [pid 4992:tid 460] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Jul 09 22:04:33.325338 2025] [core:notice] [pid 4992:tid 460] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Jul 09 22:04:33.356985 2025] [mpm_winnt:notice] [pid 4992:tid 460] AH00418: Parent: Created child process 9000
+[Wed Jul 09 22:04:35.912155 2025] [mpm_winnt:notice] [pid 9000:tid 444] AH00354: Child: Starting 64 worker threads.
+[Wed Jul 09 22:04:42.855098 2025] [mpm_winnt:notice] [pid 4992:tid 460] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jul 09 22:04:44.865172 2025] [mpm_winnt:notice] [pid 9000:tid 444] AH00364: Child: All worker threads have exited.
+[Wed Jul 09 22:04:44.902261 2025] [mpm_winnt:notice] [pid 4992:tid 460] AH00430: Parent: Child process 9000 exited successfully.
+[Thu Jul 10 09:29:41.055684 2025] [mpm_winnt:notice] [pid 4692:tid 428] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Jul 10 09:29:41.055684 2025] [mpm_winnt:notice] [pid 4692:tid 428] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Jul 10 09:29:41.055684 2025] [core:notice] [pid 4692:tid 428] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Jul 10 09:29:41.055684 2025] [mpm_winnt:notice] [pid 4692:tid 428] AH00418: Parent: Created child process 8516
+[Thu Jul 10 09:29:41.550927 2025] [mpm_winnt:notice] [pid 8516:tid 500] AH00354: Child: Starting 64 worker threads.
+[Thu Jul 10 12:20:10.138778 2025] [mpm_winnt:notice] [pid 4692:tid 428] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Jul 10 12:20:12.163248 2025] [mpm_winnt:notice] [pid 8516:tid 500] AH00364: Child: All worker threads have exited.
+[Thu Jul 10 12:20:12.199431 2025] [mpm_winnt:notice] [pid 4692:tid 428] AH00430: Parent: Child process 8516 exited successfully.
+[Thu Jul 10 12:20:59.288622 2025] [mpm_winnt:notice] [pid 4588:tid 432] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Jul 10 12:20:59.288622 2025] [mpm_winnt:notice] [pid 4588:tid 432] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Jul 10 12:20:59.288622 2025] [core:notice] [pid 4588:tid 432] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Jul 10 12:20:59.304798 2025] [mpm_winnt:notice] [pid 4588:tid 432] AH00418: Parent: Created child process 9068
+[Thu Jul 10 12:21:00.927927 2025] [mpm_winnt:notice] [pid 9068:tid 424] AH00354: Child: Starting 64 worker threads.
+[Thu Jul 10 12:21:46.395680 2025] [mpm_winnt:notice] [pid 4588:tid 432] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Jul 10 12:21:48.426200 2025] [mpm_winnt:notice] [pid 9068:tid 424] AH00364: Child: All worker threads have exited.
+[Thu Jul 10 12:21:48.463478 2025] [mpm_winnt:notice] [pid 4588:tid 432] AH00430: Parent: Child process 9068 exited successfully.
+[Thu Jul 10 12:22:18.676211 2025] [mpm_winnt:notice] [pid 4708:tid 428] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Jul 10 12:22:18.676211 2025] [mpm_winnt:notice] [pid 4708:tid 428] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Jul 10 12:22:18.676211 2025] [core:notice] [pid 4708:tid 428] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Jul 10 12:22:18.676211 2025] [mpm_winnt:notice] [pid 4708:tid 428] AH00418: Parent: Created child process 8056
+[Thu Jul 10 12:22:19.217094 2025] [mpm_winnt:notice] [pid 8056:tid 444] AH00354: Child: Starting 64 worker threads.
+[Fri Jul 18 06:35:06.290713 2025] [mpm_winnt:notice] [pid 4708:tid 428] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Fri Jul 18 06:35:08.313129 2025] [mpm_winnt:notice] [pid 8056:tid 444] AH00364: Child: All worker threads have exited.
+[Fri Jul 18 06:35:08.497809 2025] [mpm_winnt:notice] [pid 4708:tid 428] AH00430: Parent: Child process 8056 exited successfully.
+[Thu Jul 24 06:53:16.920930 2025] [mpm_winnt:notice] [pid 5020:tid 436] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Jul 24 06:53:16.922943 2025] [mpm_winnt:notice] [pid 5020:tid 436] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Jul 24 06:53:16.922943 2025] [core:notice] [pid 5020:tid 436] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Jul 24 06:53:16.931749 2025] [mpm_winnt:notice] [pid 5020:tid 436] AH00418: Parent: Created child process 7800
+[Thu Jul 24 06:53:18.088508 2025] [mpm_winnt:notice] [pid 7800:tid 448] AH00354: Child: Starting 64 worker threads.
+[Thu Aug 07 07:34:07.331843 2025] [core:warn] [pid 4896:tid 436] AH00098: pid file C:/eRaporSMK/webserver/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Aug 07 07:34:07.569226 2025] [mpm_winnt:notice] [pid 4896:tid 436] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Aug 07 07:34:07.569226 2025] [mpm_winnt:notice] [pid 4896:tid 436] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Aug 07 07:34:07.572367 2025] [core:notice] [pid 4896:tid 436] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Aug 07 07:34:07.572367 2025] [mpm_winnt:notice] [pid 4896:tid 436] AH00418: Parent: Created child process 8164
+[Thu Aug 07 07:34:08.697206 2025] [mpm_winnt:notice] [pid 8164:tid 464] AH00354: Child: Starting 64 worker threads.
+[Sun Aug 10 10:47:16.406206 2025] [mpm_winnt:notice] [pid 4896:tid 436] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun Aug 10 10:47:18.425419 2025] [mpm_winnt:notice] [pid 8164:tid 464] AH00364: Child: All worker threads have exited.
+[Sun Aug 10 10:47:18.552228 2025] [mpm_winnt:notice] [pid 4896:tid 436] AH00430: Parent: Child process 8164 exited successfully.
+[Mon Aug 11 10:10:36.836597 2025] [mpm_winnt:notice] [pid 4668:tid 428] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Mon Aug 11 10:10:36.836597 2025] [mpm_winnt:notice] [pid 4668:tid 428] AH00456: Server built: Jan 15 2023 10:24:46
+[Mon Aug 11 10:10:36.836597 2025] [core:notice] [pid 4668:tid 428] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Mon Aug 11 10:10:36.836597 2025] [mpm_winnt:notice] [pid 4668:tid 428] AH00418: Parent: Created child process 8040
+[Mon Aug 11 10:10:37.740854 2025] [mpm_winnt:notice] [pid 8040:tid 444] AH00354: Child: Starting 64 worker threads.
+[Wed Aug 13 15:22:40.974883 2025] [mpm_winnt:notice] [pid 4668:tid 428] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Aug 13 15:22:43.017158 2025] [mpm_winnt:notice] [pid 8040:tid 444] AH00364: Child: All worker threads have exited.
+[Wed Aug 13 15:22:43.192159 2025] [mpm_winnt:notice] [pid 4668:tid 428] AH00430: Parent: Child process 8040 exited successfully.
+[Thu Aug 14 07:35:21.661952 2025] [mpm_winnt:notice] [pid 4384:tid 428] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Aug 14 07:35:21.661952 2025] [mpm_winnt:notice] [pid 4384:tid 428] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Aug 14 07:35:21.661952 2025] [core:notice] [pid 4384:tid 428] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Aug 14 07:35:21.667977 2025] [mpm_winnt:notice] [pid 4384:tid 428] AH00418: Parent: Created child process 7356
+[Thu Aug 14 07:35:22.263453 2025] [mpm_winnt:notice] [pid 7356:tid 484] AH00354: Child: Starting 64 worker threads.
+[Thu Aug 14 07:36:01.927434 2025] [mpm_winnt:notice] [pid 4384:tid 428] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Aug 14 07:36:03.956787 2025] [mpm_winnt:notice] [pid 7356:tid 484] AH00364: Child: All worker threads have exited.
+[Thu Aug 14 07:36:03.995129 2025] [mpm_winnt:notice] [pid 4384:tid 428] AH00430: Parent: Child process 7356 exited successfully.
+[Thu Aug 14 07:36:38.742199 2025] [mpm_winnt:notice] [pid 4692:tid 424] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Thu Aug 14 07:36:38.742199 2025] [mpm_winnt:notice] [pid 4692:tid 424] AH00456: Server built: Jan 15 2023 10:24:46
+[Thu Aug 14 07:36:38.742199 2025] [core:notice] [pid 4692:tid 424] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Thu Aug 14 07:36:38.758308 2025] [mpm_winnt:notice] [pid 4692:tid 424] AH00418: Parent: Created child process 7868
+[Thu Aug 14 07:36:44.892881 2025] [mpm_winnt:notice] [pid 7868:tid 444] AH00354: Child: Starting 64 worker threads.
+[Tue Sep 09 07:10:42.964179 2025] [mpm_winnt:notice] [pid 4692:tid 424] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Sep 09 07:10:44.983618 2025] [mpm_winnt:notice] [pid 7868:tid 444] AH00364: Child: All worker threads have exited.
+[Tue Sep 09 07:10:45.132315 2025] [mpm_winnt:notice] [pid 4692:tid 424] AH00430: Parent: Child process 7868 exited successfully.
+[Tue Sep 09 07:11:14.785813 2025] [mpm_winnt:notice] [pid 4428:tid 192] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Sep 09 07:11:14.785813 2025] [mpm_winnt:notice] [pid 4428:tid 192] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Sep 09 07:11:14.785813 2025] [core:notice] [pid 4428:tid 192] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Sep 09 07:11:14.787815 2025] [mpm_winnt:notice] [pid 4428:tid 192] AH00418: Parent: Created child process 7756
+[Tue Sep 09 07:11:15.604783 2025] [mpm_winnt:notice] [pid 7756:tid 452] AH00354: Child: Starting 64 worker threads.
+[Tue Sep 09 07:14:32.211550 2025] [core:warn] [pid 4516:tid 432] AH00098: pid file C:/eRaporSMK/webserver/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Sep 09 07:14:32.374807 2025] [mpm_winnt:notice] [pid 4516:tid 432] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Sep 09 07:14:32.376819 2025] [mpm_winnt:notice] [pid 4516:tid 432] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Sep 09 07:14:32.376819 2025] [core:notice] [pid 4516:tid 432] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Sep 09 07:14:32.378836 2025] [mpm_winnt:notice] [pid 4516:tid 432] AH00418: Parent: Created child process 7880
+[Tue Sep 09 07:14:33.019456 2025] [mpm_winnt:notice] [pid 7880:tid 476] AH00354: Child: Starting 64 worker threads.
+[Tue Sep 23 15:26:39.019457 2025] [mpm_winnt:notice] [pid 4516:tid 432] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Sep 23 15:26:41.038233 2025] [mpm_winnt:notice] [pid 7880:tid 476] AH00364: Child: All worker threads have exited.
+[Tue Sep 23 15:26:41.162859 2025] [mpm_winnt:notice] [pid 4516:tid 432] AH00430: Parent: Child process 7880 exited successfully.
+[Tue Sep 23 15:27:12.216372 2025] [mpm_winnt:notice] [pid 4428:tid 436] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Sep 23 15:27:12.218379 2025] [mpm_winnt:notice] [pid 4428:tid 436] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Sep 23 15:27:12.218379 2025] [core:notice] [pid 4428:tid 436] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Sep 23 15:27:12.218379 2025] [mpm_winnt:notice] [pid 4428:tid 436] AH00418: Parent: Created child process 7808
+[Tue Sep 23 15:27:13.207883 2025] [mpm_winnt:notice] [pid 7808:tid 444] AH00354: Child: Starting 64 worker threads.
+[Tue Sep 23 15:27:55.243395 2025] [mpm_winnt:notice] [pid 4428:tid 436] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Sep 23 15:27:57.265094 2025] [mpm_winnt:notice] [pid 7808:tid 444] AH00364: Child: All worker threads have exited.
+[Tue Sep 23 15:27:57.304730 2025] [mpm_winnt:notice] [pid 4428:tid 436] AH00430: Parent: Child process 7808 exited successfully.
+[Tue Sep 23 15:28:39.316418 2025] [mpm_winnt:notice] [pid 4572:tid 428] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Tue Sep 23 15:28:39.316418 2025] [mpm_winnt:notice] [pid 4572:tid 428] AH00456: Server built: Jan 15 2023 10:24:46
+[Tue Sep 23 15:28:39.316418 2025] [core:notice] [pid 4572:tid 428] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Tue Sep 23 15:28:39.332231 2025] [mpm_winnt:notice] [pid 4572:tid 428] AH00418: Parent: Created child process 8900
+[Tue Sep 23 15:28:41.269819 2025] [mpm_winnt:notice] [pid 8900:tid 456] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 22 10:12:33.157008 2025] [mpm_winnt:notice] [pid 4572:tid 428] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Oct 22 10:12:35.176315 2025] [mpm_winnt:notice] [pid 8900:tid 456] AH00364: Child: All worker threads have exited.
+[Wed Oct 22 10:12:35.327878 2025] [mpm_winnt:notice] [pid 4572:tid 428] AH00430: Parent: Child process 8900 exited successfully.
+[Wed Oct 22 10:13:25.777520 2025] [mpm_winnt:notice] [pid 4648:tid 468] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Oct 22 10:13:25.777520 2025] [mpm_winnt:notice] [pid 4648:tid 468] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Oct 22 10:13:25.777520 2025] [core:notice] [pid 4648:tid 468] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Oct 22 10:13:25.791549 2025] [mpm_winnt:notice] [pid 4648:tid 468] AH00418: Parent: Created child process 4476
+[Wed Oct 22 10:13:27.295626 2025] [mpm_winnt:notice] [pid 4476:tid 456] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 22 10:14:10.603866 2025] [mpm_winnt:notice] [pid 4648:tid 468] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Oct 22 10:14:12.632817 2025] [mpm_winnt:notice] [pid 4476:tid 456] AH00364: Child: All worker threads have exited.
+[Wed Oct 22 10:14:12.653069 2025] [mpm_winnt:notice] [pid 4648:tid 468] AH00430: Parent: Child process 4476 exited successfully.
+[Wed Oct 22 10:14:58.499400 2025] [mpm_winnt:notice] [pid 4448:tid 428] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Oct 22 10:14:58.499400 2025] [mpm_winnt:notice] [pid 4448:tid 428] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Oct 22 10:14:58.499400 2025] [core:notice] [pid 4448:tid 428] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Oct 22 10:14:58.531191 2025] [mpm_winnt:notice] [pid 4448:tid 428] AH00418: Parent: Created child process 7636
+[Wed Oct 22 10:15:00.272381 2025] [mpm_winnt:notice] [pid 7636:tid 444] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 29 11:06:21.243936 2025] [php:error] [pid 7636:tid 1980] [client ::1:59716] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in C:\\eRaporSMK\\dataweb\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Compilers\\Concerns\\CompilesClasses.php on line 20
+[Sat Nov 15 18:29:36.142218 2025] [mpm_winnt:notice] [pid 4448:tid 428] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sat Nov 15 18:29:38.188105 2025] [mpm_winnt:notice] [pid 7636:tid 444] AH00364: Child: All worker threads have exited.
+[Sat Nov 15 18:29:38.267536 2025] [mpm_winnt:notice] [pid 4448:tid 428] AH00430: Parent: Child process 7636 exited successfully.
+[Sat Nov 15 18:30:07.534575 2025] [mpm_winnt:notice] [pid 4604:tid 432] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Sat Nov 15 18:30:07.534575 2025] [mpm_winnt:notice] [pid 4604:tid 432] AH00456: Server built: Jan 15 2023 10:24:46
+[Sat Nov 15 18:30:07.534575 2025] [core:notice] [pid 4604:tid 432] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Sat Nov 15 18:30:07.534575 2025] [mpm_winnt:notice] [pid 4604:tid 432] AH00418: Parent: Created child process 6288
+[Sat Nov 15 18:30:08.310082 2025] [mpm_winnt:notice] [pid 6288:tid 448] AH00354: Child: Starting 64 worker threads.
+[Sat Nov 15 18:30:53.187747 2025] [mpm_winnt:notice] [pid 4604:tid 432] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sat Nov 15 18:30:55.210395 2025] [mpm_winnt:notice] [pid 6288:tid 448] AH00364: Child: All worker threads have exited.
+[Sat Nov 15 18:30:55.247462 2025] [mpm_winnt:notice] [pid 4604:tid 432] AH00430: Parent: Child process 6288 exited successfully.
+[Sat Nov 15 18:31:25.308195 2025] [mpm_winnt:notice] [pid 4812:tid 432] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Sat Nov 15 18:31:25.308195 2025] [mpm_winnt:notice] [pid 4812:tid 432] AH00456: Server built: Jan 15 2023 10:24:46
+[Sat Nov 15 18:31:25.308195 2025] [core:notice] [pid 4812:tid 432] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Sat Nov 15 18:31:25.310202 2025] [mpm_winnt:notice] [pid 4812:tid 432] AH00418: Parent: Created child process 8652
+[Sat Nov 15 18:31:25.670826 2025] [mpm_winnt:notice] [pid 8652:tid 448] AH00354: Child: Starting 64 worker threads.
+[Sat Nov 15 18:31:38.234074 2025] [mpm_winnt:notice] [pid 4812:tid 432] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sat Nov 15 18:31:40.263992 2025] [mpm_winnt:notice] [pid 8652:tid 448] AH00364: Child: All worker threads have exited.
+[Sat Nov 15 18:31:40.302697 2025] [mpm_winnt:notice] [pid 4812:tid 432] AH00430: Parent: Child process 8652 exited successfully.
+[Wed Nov 26 07:24:15.589584 2025] [mpm_winnt:notice] [pid 4912:tid 188] AH00455: Apache/2.4.55 (Win64) OpenSSL/1.1.1s PHP/8.1.23 configured -- resuming normal operations
+[Wed Nov 26 07:24:15.591797 2025] [mpm_winnt:notice] [pid 4912:tid 188] AH00456: Server built: Jan 15 2023 10:24:46
+[Wed Nov 26 07:24:15.591797 2025] [core:notice] [pid 4912:tid 188] AH00094: Command line: 'C:\\eRaporSMK\\webserver\\bin\\httpd.exe -d C:/eRaporSMK/webserver'
+[Wed Nov 26 07:24:15.596825 2025] [mpm_winnt:notice] [pid 4912:tid 188] AH00418: Parent: Created child process 7648
+[Wed Nov 26 07:24:16.924000 2025] [mpm_winnt:notice] [pid 7648:tid 452] AH00354: Child: Starting 64 worker threads.
+[Thu Nov 27 10:16:50.402326 2025] [mpm_winnt:notice] [pid 4912:tid 188] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Nov 27 10:16:52.423297 2025] [mpm_winnt:notice] [pid 7648:tid 452] AH00364: Child: All worker threads have exited.
+[Thu Nov 27 10:16:52.581092 2025] [mpm_winnt:notice] [pid 4912:tid 188] AH00430: Parent: Child process 7648 exited successfully.
